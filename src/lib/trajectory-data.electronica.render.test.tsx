@@ -8,7 +8,7 @@
  * introduced by this change.
  *
  * NOTE on the exact empty-state string: for electronica's real dataset every
- * driver (D1–D5) has at least one Layer-1 item (TECHNOLOGIES covers all 5
+ * driver (D1–D4) has at least one Layer-1 item (TECHNOLOGIES covers all 4
  * sectors), so the driver-level "No hay ítems para este driver." message in
  * TrajectoryMap.tsx never fires — that message only renders when a driver has
  * literally zero items across ALL layers. The per-layer emptiness of L2–L4
@@ -61,12 +61,12 @@ function emptyCopiesPerLayer(): number {
   return copies;
 }
 
-function layerCount(driverKey: string, layer: string) {
-  return dataset.items.filter((i) => i.driver === driverKey && i.layer === layer).length;
+function layerCount(driverKey: string, layer: string, ds = dataset) {
+  return ds.items.filter((i) => i.driver === driverKey && i.layer === layer).length;
 }
 
-function assertDriverRendering(driverKey: string, copies: number) {
-  const driverL1Items = dataset.items.filter(
+function assertDriverRendering(driverKey: string, copies: number, ds = dataset) {
+  const driverL1Items = ds.items.filter(
     (i) => i.driver === driverKey && i.layer === "L1"
   );
   expect(driverL1Items.length).toBeGreaterThan(0);
@@ -75,13 +75,13 @@ function assertDriverRendering(driverKey: string, copies: number) {
   expect(findNodeButtons(driverL1Items[0].title).length).toBeGreaterThan(0);
 
   // Every transcribed L2–L4 item of the driver renders as a node.
-  for (const item of dataset.items.filter((i) => i.driver === driverKey && i.layer !== "L1")) {
+  for (const item of ds.items.filter((i) => i.driver === driverKey && i.layer !== "L1")) {
     expect(findNodeButtons(item.title).length, item.id).toBeGreaterThan(0);
   }
 
   // Layers without items for this driver keep the engine's native empty copy
   // (each lane renders it twice: desktop grid + phone accordion).
-  const emptyLayers = SUPPORT_LAYERS.filter((l) => layerCount(driverKey, l) === 0).length;
+  const emptyLayers = SUPPORT_LAYERS.filter((l) => layerCount(driverKey, l, ds) === 0).length;
   expect(screen.queryAllByText("Sin ítems en esta capa.")).toHaveLength(emptyLayers * copies);
 
   // The driver-level empty state never fires because every driver has L1 items.
@@ -100,14 +100,26 @@ describe("TrajectoryMap + electronicaConfig (layers sourced from the informe)", 
     assertDriverRendering("D1", copies);
   });
 
-  it("keeps the native empty-layer copy where a driver has no items (D3 has no L2)", async () => {
+  it("populates every support layer of every driver from the informe", () => {
+    for (const driver of electronicaConfig.drivers) {
+      for (const layer of SUPPORT_LAYERS) {
+        expect(layerCount(driver.key, layer), `${driver.key} ${layer}`).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it("keeps the native empty-layer copy where a layer has no items for a driver", async () => {
     const user = userEvent.setup();
     const copies = emptyCopiesPerLayer();
-    render(<TrajectoryMap config={electronicaConfig} dataset={dataset} />);
+    // Same dataset minus D3's infrastructure items: a lane with nothing to show.
+    const withoutD3L2 = {
+      items: dataset.items.filter((i) => !(i.driver === "D3" && i.layer === "L2")),
+    };
+    render(<TrajectoryMap config={electronicaConfig} dataset={withoutD3L2} />);
 
     await user.click(screen.getByRole("tab", { name: /^D3/ }));
 
-    expect(layerCount("D3", "L2")).toBe(0);
-    assertDriverRendering("D3", copies);
+    expect(layerCount("D3", "L2", withoutD3L2)).toBe(0);
+    assertDriverRendering("D3", copies, withoutD3L2);
   });
 });

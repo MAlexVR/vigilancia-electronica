@@ -160,7 +160,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
             <p className="text-sm text-muted-foreground leading-relaxed">
               Visualiza la <strong>evolución de capacidades del área de Electrónica del
               CEET en el tiempo</strong> (horizonte 2026-2036) organizada por
-              direccionadores estratégicos (D1–D5) y cuatro capas de acción.
+              direccionadores estratégicos (D1–D4) y cuatro capas de acción.
             </p>
 
             {/* 4 capas */}
@@ -187,7 +187,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
 
             <p className="text-xs text-muted-foreground leading-relaxed">
               Las capas L1–L4 no deben confundirse con los códigos de línea
-              tecnológica (L01–L24) del radar: cada nodo de la capa Tecnologías
+              tecnológica (L01–L26) del radar: cada nodo de la capa Tecnologías
               corresponde a una línea.
             </p>
             {/* Cómo usarlo */}
@@ -204,7 +204,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
                 <li className="flex items-start gap-1.5">
                   <span className="text-sena-green font-bold mt-0.5">→</span>
                   <span>
-                    <strong>Navegar:</strong> selecciona el direccionador estratégico (D1–D5)
+                    <strong>Navegar:</strong> selecciona el direccionador estratégico (D1–D4)
                     con los tabs superiores; las filas representan las capas de acción.
                   </span>
                 </li>

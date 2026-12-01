@@ -13,7 +13,7 @@ export const schema: RadarSchema = schemaJson as unknown as RadarSchema;
 // ═══════════════════════════════════════════════════════════════
 
 const RING_ORDER = ["adopt", "trial", "assess", "monitor"];
-const SECTOR_ORDER = ["D1", "D2", "D3", "D4", "D5"];
+const SECTOR_ORDER = schemaJson.sectors.map((s) => s.id);
 
 export const RINGS: Ring[] = [...schema.rings]
   .sort((a, b) => a.order - b.order)
@@ -69,7 +69,8 @@ export function techShortLabel(tech: Pick<Technology, "name" | "nameLines">): st
   return tech.nameLines?.join(" ") ?? tech.name;
 }
 
-export const SECTOR_ANGLE = 72;
+/** Angular width of each sector: the circle split evenly among the dataset's sectors. */
+export const SECTOR_ANGLE = 360 / schema.sectors.length;
 
 export const RADAR_LAYOUT = {
   viewBoxWidth: schema.layout?.viewBoxWidth ?? 1200,

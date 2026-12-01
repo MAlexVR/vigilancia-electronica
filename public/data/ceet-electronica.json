@@ -8,7 +8,7 @@
       "label": "ADOPTAR",
       "order": 0,
       "innerRadius": 0,
-      "outerRadius": 110,
+      "outerRadius": 175,
       "color": "#2E7D32",
       "fillColor": "#C8E6C9",
       "borderColor": "#81C784",
@@ -21,8 +21,8 @@
       "id": "trial",
       "label": "PROBAR",
       "order": 1,
-      "innerRadius": 110,
-      "outerRadius": 210,
+      "innerRadius": 175,
+      "outerRadius": 275,
       "color": "#558B2F",
       "fillColor": "#E1F0C4",
       "borderColor": "#AED581",
@@ -35,8 +35,8 @@
       "id": "assess",
       "label": "EVALUAR",
       "order": 2,
-      "innerRadius": 210,
-      "outerRadius": 305,
+      "innerRadius": 275,
+      "outerRadius": 340,
       "color": "#F9A825",
       "fillColor": "#FFF3CD",
       "borderColor": "#FFD54F",
@@ -49,7 +49,7 @@
       "id": "monitor",
       "label": "MONITOREAR",
       "order": 3,
-      "innerRadius": 305,
+      "innerRadius": 340,
       "outerRadius": 400,
       "color": "#E64A19",
       "fillColor": "#FFE0D2",
@@ -63,13 +63,13 @@
   "sectors": [
     {
       "id": "D1",
-      "label": "Microelectrónica, semiconductores y diseño electrónico avanzado",
-      "shortLabel": "D1: Microelectrónica, semiconductores y diseño electrónico avanzado",
+      "label": "Diseño de dispositivos y sistemas electrónicos",
+      "shortLabel": "D1: Diseño de dispositivos y sistemas electrónicos",
       "labelLines": [
-        "D1: Microelectrónica y",
-        "Diseño Electrónico"
+        "D1: Diseño de Dispositivos",
+        "y Sistemas"
       ],
-      "startAngle": -18,
+      "startAngle": -90,
       "color": "#1565C0",
       "bgLight": "#E3F2FD",
       "bgDark": "rgba(21,101,192,0.12)",
@@ -77,13 +77,13 @@
     },
     {
       "id": "D2",
-      "label": "Electrónica de potencia, energía y electrificación sostenible",
-      "shortLabel": "D2: Electrónica de potencia, energía y electrificación sostenible",
+      "label": "Electrónica aplicada de alta confiabilidad",
+      "shortLabel": "D2: Electrónica aplicada de alta confiabilidad",
       "labelLines": [
-        "D2: Potencia, Energía y",
-        "Electrificación"
+        "D2: Electrónica de Alta",
+        "Confiabilidad"
       ],
-      "startAngle": 54,
+      "startAngle": 0,
       "color": "#C62828",
       "bgLight": "#FFEBEE",
       "bgDark": "rgba(198,40,40,0.12)",
@@ -91,13 +91,13 @@
     },
     {
       "id": "D3",
-      "label": "Inteligencia distribuida y automatización industrial avanzada",
-      "shortLabel": "D3: Inteligencia distribuida y automatización industrial avanzada",
+      "label": "Automatización industrial avanzada, inteligente y sostenible",
+      "shortLabel": "D3: Automatización industrial avanzada, inteligente y sostenible",
       "labelLines": [
         "D3: Automatización",
         "Industrial Avanzada"
       ],
-      "startAngle": 126,
+      "startAngle": 90,
       "color": "#F57F17",
       "bgLight": "#FFF3E0",
       "bgDark": "rgba(245,127,23,0.12)",
@@ -105,692 +105,801 @@
     },
     {
       "id": "D4",
-      "label": "Electrónica aplicada a sectores estratégicos: salud, aeroespacial y movilidad",
-      "shortLabel": "D4: Electrónica aplicada a sectores estratégicos: salud, aeroespacial y movilidad",
+      "label": "Electrónica de consumo masivo",
+      "shortLabel": "D4: Electrónica de consumo masivo",
       "labelLines": [
-        "D4: Salud, Aeroespacial y",
-        "Movilidad"
+        "D4: Electrónica de Consumo",
+        "Masivo"
       ],
-      "startAngle": 198,
+      "startAngle": 180,
       "color": "#6A1B9A",
       "bgLight": "#F3E5F5",
       "bgDark": "rgba(106,27,154,0.12)",
-      "icon": "🚀"
-    },
-    {
-      "id": "D5",
-      "label": "Electrónica de consumo masivo, hogar inteligente y medios digitales",
-      "shortLabel": "D5: Electrónica de consumo masivo, hogar inteligente y medios digitales",
-      "labelLines": [
-        "D5: Electrónica de Consumo",
-        "Masivo"
-      ],
-      "startAngle": 270,
-      "color": "#00695C",
-      "bgLight": "#E0F2F1",
-      "bgDark": "rgba(0,105,92,0.12)",
       "icon": "📱"
     }
   ],
   "items": [
     {
       "id": "T01",
-      "name": "Semiconductores avanzados: arquitecturas abiertas (RISC-V) y empaquetado avanzado",
+      "name": "Diseño, verificación y prototipado de circuitos integrados y sistemas en chip",
       "nameLines": [
-        "Semiconductores Abiertos",
-        "(RISC-V)"
+        "Diseño y Prototipado de CI",
+        "y SoC"
       ],
       "code": "L01",
       "sectorId": "D1",
-      "ringId": "monitor",
-      "angleOff": 0,
+      "ringId": "trial",
+      "angleOff": 26,
+      "labelDy": -4,
+      "labelDx": 80,
       "maturity": {
         "scaleId": "trl",
-        "value": 2
+        "value": 6
       },
-      "description": "Semiconductores abiertos RISC-V (alternativa a ARM/x86) y empaquetado avanzado por chiplets (UCIe); tecnología habilitadora de base con escasa oferta formativa actual en el CEET.",
+      "description": "Democratización del silicio con plataformas de prototipado de bajo costo y redes nacionales \"lab-to-fab\".",
       "metadata": {
-        "impact": "Medio",
-        "horizon": "Largo (5-10 años)",
+        "impact": "Medio-alto",
+        "horizon": "1-3 / 3-5 años",
         "sublines": [
-          "Arquitecturas de conjunto de instrucciones abiertas RISC-V como alternativa a ARM/x86, con RISC-V posicionándose activamente como plataforma nativa de IA y propuestas de interfaz unificada de aceleración de IA para el propio conjunto de instrucciones",
-          "Empaquetado avanzado: chiplets, interposers y empaquetado a nivel de panel, sobre el estándar abierto de interconexión de chiplets Universal Chiplet Interconnect Express (UCIe)",
-          "Diseño de silicio personalizado (ASIC) para aplicaciones de IA de borde e industriales"
+          "Flujos de diseño abiertos y prototipado en obleas multiproyecto",
+          "Arquitecturas de procesador abiertas y libres de licencia para sistemas embebidos, de borde y críticos",
+          "Síntesis de alto nivel y diseño basado en modelos",
+          "Verificación funcional, de protocolos de interconexión y diseño para prueba",
+          "Automatización del diseño electrónico asistida por IA (RTL, verificación y disposición física)",
+          "Técnicas de diseño de bajo consumo y cómputo aproximado"
         ],
-        "tendencias": "EMERGENTE con impulso pesado (TRL medio a largo plazo, 5-10 años, para consolidación de RISC-V; empaquetado avanzado ya en escalamiento comercial de corto a medio plazo). RISC-V International sumó 17 nuevos miembros institucionales en 2025; ABI Research proyecta 129 millones de chips RISC-V embarcados en dispositivos de IA de borde para 2030. La OCDE (2025) documenta una concentración geográfica muy alta de la capacidad de fabricación de semiconductores, y la actualización 2023 de la hoja de ruta internacional de dispositivos y sistemas (IRDS, IEEE) confirma la trayectoria de escalamiento tecnológico del sector. Principal barrera: madurez limitada del ecosistema de software para RISC-V y altos costos de fabricación en nodos avanzados. IMPLICACIÓN CEET: Brecha CRÍTICA. Tecnología habilitadora de base con escasa oferta formativa actual en diseño de silicio abierto, interconexión de chiplets (UCIe) y empaquetado avanzado."
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 1-3 / 3-5 años; impacto Medio-alto). Democratización del silicio con plataformas de prototipado de bajo costo y redes nacionales \"lab-to-fab\" (Cohen, 2025; Lee, 2024, 2025b; Shah, 2022a; UmbraLogic Technologies LLC, s. f.-a, s. f.-b); la arquitectura abierta RISC-V pasaría de 2,5 % a 33,7 % de penetración (2021-2031) y se usa en automoción, espacio e IA de borde (RISC-V International, 2025b; Shah, 2022c); síntesis de alto nivel y diseño basado en modelos reducen iteraciones de prototipo (Marumoto y Nishide, 2022; Siemens EDA, s. f.-d); la IA generativa y el aprendizaje por refuerzo automatizan RTL, verificación y disposición física (Accenture, 2026; Manukovsky et al., 2026; Pastor, 2021; X. Wang et al., 2024); diseño de bajo consumo y aritmética aproximada (Arya et al., 2022; Gavaskar et al., 2026). Principal barrera: Costo de herramientas comerciales y madurez desigual del ecosistema de software abierto; sin fabricación de obleas en Colombia. IMPLICACIÓN CEET: Brecha ALTA. Ningún programa enseña lenguajes de descripción de hardware ni flujos de diseño de CI; la competencia más cercana es firmware en 224201. Fuentes (APA 7): (ABI Research, 2024; Accenture, 2026; Arya et al., 2022; Cohen, 2025; European Court of Auditors, 2025; Gavaskar et al., 2026; IEEE, 2024; Lee, 2024, 2025a, 2025b; Manukovsky et al., 2026; Marumoto y Nishide, 2022; Masse, 2022; OECD, 2025; Organización Mundial de la Propiedad Intelectual, 2024d; Pastor, 2021; RISC-V International, 2025b; SEMI, 2025b; Shah, 2022a, 2022c; Shenzhen Sacoh Electronic Co., Ltd, 2025; Siemens EDA, s. f.-b, s. f.-c, s. f.-d; UmbraLogic Technologies LLC, s. f.-a, s. f.-b; X. Wang et al., 2024)."
       }
     },
     {
       "id": "T02",
-      "name": "Fabricación avanzada de PCB, diseño electrónico asistido (EDA) y empaquetado de semiconductores",
+      "name": "Empaquetado avanzado, integración heterogénea y pruebas de semiconductores",
       "nameLines": [
-        "PCB, EDA y Empaquetado de",
-        "Semiconductores"
+        "Empaquetado Avanzado e",
+        "Integración Heterogénea"
       ],
       "code": "L02",
       "sectorId": "D1",
-      "ringId": "trial",
-      "angleOff": -15,
+      "ringId": "assess",
+      "angleOff": -22,
+      "labelDy": 28,
       "maturity": {
         "scaleId": "trl",
-        "value": 7
+        "value": 4
       },
-      "description": "Diseño electrónico asistido (EDA) con IA, PCB flexibles/HDI y empaquetado avanzado 3DIC; formación consolidada en PCB, con oportunidad de actualización hacia EDA basado en IA.",
+      "description": "Transición del SoC monolítico a la integración multi-dado con estándares abiertos de interconexión; óptica co-empaquetada sobre sustratos de vidrio y fotónica integrada.",
       "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-3 años)",
+        "impact": "Medio (monitoreo)",
+        "horizon": "3-5 / 5-10 años",
         "sublines": [
-          "Herramientas EDA/CAD para circuitos impresos con ruteo asistido por IA y colaboración en la nube",
-          "Fabricación de PCB flexibles y de alta densidad de interconexión (HDI)",
-          "Empaquetado 3DIC y Fan-Out Panel Level Packaging para módulos de IA y alto desempeño",
-          "Desensamblaje mecánico/robótico, minería urbana y manejo de fin de vida (e-waste) de PCB: sustratos biodegradables y reciclables (vitrímeros, nanocelulosa), fabricación aditiva de bajo residuo e impacto del crecimiento de e-waste asociado al cómputo de IA"
+          "Integración 2.5D/3D de múltiples dados y estándares abiertos de interconexión entre dados",
+          "Co-diseño multifísico (térmico, mecánico y eléctrico) e integridad de señal en el encapsulado",
+          "Fotónica integrada y óptica co-empaquetada",
+          "Nuevos materiales, sustratos y arquitecturas de dispositivo (hoja de ruta de nanoelectrónica)",
+          "Dispositivos de potencia y RF de banda prohibida amplia integrados en el chip y en la tarjeta",
+          "Instrumentación embebida y monitoreo del silicio durante su vida útil"
         ],
-        "tendencias": "ALZA con componentes emergentes (TRL 8-9 en herramientas EDA comerciales y PCB flexibles, mercado ya valorado en USD 23.800 millones en 2024; TRL 6-8 en empaquetado avanzado 3DIC, con escalamiento proyectado hacia 2028: 1,4 millones de obleas procesadas por mes). Principal barrera: descontinuación de herramientas heredadas (Autodesk Eagle se retira en 2026) y límites físicos del escalado de un solo chip que obligan a migrar hacia integración heterogénea. IMPLICACIÓN CEET: Brecha MODERADA. Formación en diseño de PCB ya consolidada; se requiere actualización hacia herramientas EDA basadas en IA y nociones de empaquetado avanzado. La sublínea SL02d se sustenta en evidencia convergente en el eje del Direccionador 1 (8 de 52 artículos, Área 4: manufactura aditiva, PCB biodegradables, vitrímeros reciclables, desensamblaje mecánico/robótico, modelado de e-waste por IA generativa), en Documentos Sectoriales (OMS 2021 - e-waste y salud infantil; EPO/IEA 2026 - circularidad de baterías) y en Patentes (categoría 5, ensamblaje/empaquetado)."
+        "tendencias": "EMERGENTE en validación (TRL 3-5; fase EVALUAR, horizonte 3-5 / 5-10 años; impacto Medio (monitoreo)). Transición del SoC monolítico a la integración multi-dado con estándares abiertos de interconexión (Jin et al., 2022; Mahajan et al., 2026; Shah, 2022b; Siemens EDA, s. f.-a, s. f.-c, s. f.-e); óptica co-empaquetada sobre sustratos de vidrio y fotónica integrada (Chen et al., 2025; MOSIS 2.0, s. f.; Wan et al., 2025); hoja de ruta IRDS hacia transistores de compuerta envolvente, materiales 2D y alimentación posterior (Gargini et al., 2022; Ryckaert y Samavedam, 2024; Wang et al., 2026); potencia integrada en chip y tarjeta (Huesgen, 2022; Nikandish, 2024); monitoreo del silicio en vida útil (Siemens EDA, s. f.-h). Principal barrera: No hay industria local de empaquetado; altos costos y escasa estandarización de las soluciones post-silicio. IMPLICACIÓN CEET: Brecha BAJA (monitoreo). Conocimiento de contexto para diseño de producto e instructores; no prioritario para formación titulada. Fuentes (APA 7): (Chen et al., 2025; Gargini et al., 2022; Huesgen, 2022; IEEE Electronics Packaging Society, 2026; Jin et al., 2022; Mahajan et al., 2026; MOSIS 2.0, s. f.; Nikandish, 2024; Ryckaert y Samavedam, 2024; SEMI, 2025a; Shah, 2022b; Shanghai University, 2024; Siemens EDA, s. f.-a, s. f.-c, s. f.-e, s. f.-f, s. f.-h; TechInsights, 2024; UCIe Consortium, s. f.; Wan et al., 2025; Wang et al., 2026)."
       }
     },
     {
       "id": "T03",
-      "name": "Computación neuromórfica y arquitecturas de ultra-bajo consumo para IA de borde",
+      "name": "Software y firmware para microcontroladores, sistemas en chip y lógica programable",
       "nameLines": [
-        "Computación Neuromórfica",
-        "de Bajo Consumo"
+        "Firmware para MCU, SoC y",
+        "Lógica Programable"
       ],
       "code": "L03",
       "sectorId": "D1",
-      "ringId": "monitor",
-      "angleOff": -7,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 2
-      },
-      "description": "Computación neuromórfica de ultra-bajo consumo (chips inspirados en el cerebro, procesamiento por eventos); señal débil emergente, recomendable solo monitoreo continuo.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Largo (5-10 años)",
-        "sublines": [
-          "Chips neuromórficos inspirados en la arquitectura del cerebro para inferencia de IA de bajo consumo",
-          "Procesamiento por eventos (event-driven) frente al cómputo síncrono tradicional",
-          "Aplicaciones de sensórica siempre activa (always-on) en dispositivos de borde con restricción energética"
-        ],
-        "tendencias": "SEÑAL DÉBIL EMERGENTE (TRL temprano). Tecnología presente todavía en un número reducido de familias de patentes, en fase de investigación y prototipado, con potencial de complementar o sustituir arquitecturas de IA de borde convencionales en aplicaciones de ultra-bajo consumo (relacionado con L14). Principal barrera: inmadurez del ecosistema de herramientas de programación y ausencia de estándares de referencia. IMPLICACIÓN CEET: Brecha BAJA (monitoreo). Tecnología de horizonte largo; se recomienda monitoreo continuo antes de invertir en formación específica."
-      }
-    },
-    {
-      "id": "T04",
-      "name": "Empaquetado post-silicio: sustratos de vidrio y fotónica de silicio",
-      "nameLines": [
-        "Empaquetado Post-Silicio",
-        "(Vidrio y Fotónica)"
-      ],
-      "code": "L04",
-      "sectorId": "D1",
-      "ringId": "monitor",
-      "angleOff": 16,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 2
-      },
-      "description": "Empaquetado post-silicio: sustratos de vidrio y fotónica de silicio para interconexión óptica entre chiplets; horizonte largo, no prioritario para formación inmediata.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Largo (5-10 años)",
-        "sublines": [
-          "Sustratos de vidrio como alternativa de empaquetado a los sustratos orgánicos tradicionales",
-          "Fotónica de silicio para interconexión óptica de alta velocidad entre chiplets",
-          "Integración híbrida electrónica-fotónica para módulos de cómputo de alto desempeño, incluida la óptica co-empaquetada (Co-Packaged Optics, CPO) como posible alternativa a la interconexión eléctrica de cobre en módulos de IA de alto desempeño"
-        ],
-        "tendencias": "SEÑAL DÉBIL EMERGENTE (TRL temprano). Alternativas de empaquetado más allá del silicio tradicional, impulsadas por los límites físicos y térmicos del escalado de un solo chip (relacionado con L02). Principal barrera: costos de fabricación aún no competitivos frente al empaquetado convencional y escasa estandarización. IMPLICACIÓN CEET: Brecha BAJA (monitoreo). Horizonte de maduración largo (>7 años); no prioritario para formación inmediata."
-      }
-    },
-    {
-      "id": "T05",
-      "name": "Sensórica cuántica aplicada a IoT agroindustrial, de salud y ambiental",
-      "nameLines": [
-        "Sensórica Cuántica",
-        "Aplicada"
-      ],
-      "code": "L05",
-      "sectorId": "D1",
-      "ringId": "monitor",
-      "angleOff": 7,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 2
-      },
-      "description": "Sensórica cuántica aplicada a IoT agroindustrial, de salud y ambiental; financiación incipiente en Colombia, sin evidencia de escalamiento comercial aún.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Largo (5-10 años)",
-        "sublines": [
-          "Sensores cuánticos de campo magnético y gravimétricos para aplicaciones agroindustriales y ambientales",
-          "Relojes atómicos miniaturizados para sincronización de precisión en redes de sensores",
-          "Prototipos de sensórica cuántica para monitoreo de salud no invasivo"
-        ],
-        "tendencias": "SEÑAL DÉBIL EMERGENTE (TRL muy temprano). Financiada de forma incipiente en convocatorias nacionales de ciencia y tecnología en Colombia (Minciencias); sin evidencia aún de escalamiento comercial. Principal barrera: costo y complejidad de los sistemas de sensórica cuántica y ausencia de cadena de valor local. IMPLICACIÓN CEET: Brecha BAJA (monitoreo). Horizonte de largo plazo; relevante para vigilancia continua más que para oferta formativa inmediata."
-      }
-    },
-    {
-      "id": "T06",
-      "name": "Redes inteligentes, sistemas de gestión de batería (BMS) y electromovilidad",
-      "nameLines": [
-        "Redes Inteligentes, BMS y",
-        "Electromovilidad"
-      ],
-      "code": "L06",
-      "sectorId": "D2",
-      "ringId": "trial",
-      "angleOff": -22,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 7
-      },
-      "description": "Redes inteligentes, BMS y electromovilidad: gestión de batería y convertidores grid-forming, impulsados por la caída de precios del litio y el auge de la química LFP.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-3 años)",
-        "sublines": [
-          "Convertidores grid-forming y grid-following con control droop y de máquina síncrona virtual",
-          "Sistemas de Gestión de Batería (BMS) para monitoreo de voltaje, corriente y temperatura de celdas",
-          "Integración de generación renovable variable y almacenamiento estacionario en redes de baja inercia"
-        ],
-        "tendencias": "ALZA (TRL corto a medio plazo). Caída de precios de baterías de litio de 20% en 2024 (la mayor desde 2017, según la Agencia Internacional de Energía); la química LFP alcanza cerca de 50% del mercado global de baterías de vehículos eléctricos en 2024; salto notable en patentamiento de BMS después de 2020, liderado por China, Corea del Sur, Estados Unidos e India. Principal barrera: costo del balanceo de celdas y gestión térmica, y estandarización incompleta de protocolos de comunicación BMS-vehículo. IMPLICACIÓN CEET: Brecha ALTA. Se requiere fortalecer formación en electrónica de potencia aplicada a electromovilidad y gestión de baterías."
-      }
-    },
-    {
-      "id": "T07",
-      "name": "Instrumentación electrónica de control de procesos industriales y cadena de frío",
-      "nameLines": [
-        "Instrumentación de",
-        "Procesos y Cadena de Frío"
-      ],
-      "code": "L07",
-      "sectorId": "D2",
       "ringId": "adopt",
-      "angleOff": 1,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 9
-      },
-      "description": "Instrumentación electrónica de procesos industriales y cadena de frío: VFD, válvulas de expansión electrónica y control PID/MPC en la nube, ya madura en mercados desarrollados.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-2 años)",
-        "sublines": [
-          "Variadores de frecuencia (VFD) y válvulas de expansión electrónica (EEV) en sistemas de refrigeración",
-          "Controladores PID digitales y control predictivo basado en modelo (MPC) en la nube",
-          "Sensores y dataloggers IoT de temperatura y humedad para monitoreo de cadena de frío farmacéutica y alimentaria"
-        ],
-        "tendencias": "ALZA de origen regulatorio (TRL 9 en mercados desarrollados, en escalamiento en Latinoamérica). El mercado global de VFD se valora en USD 31.400 millones en 2026 (proyectado a USD 48.400 millones en 2033); el de válvulas de expansión electrónica crecerá de USD 696 a USD 1.600 millones (2022-2032); el de monitoreo de cadena de frío, de USD 8.520 a USD 25.110 millones (2025-2034). Principal barrera: costo de retrofit de instrumentación digital sobre plantas de generación anterior. IMPLICACIÓN CEET: Brecha MODERADA. Formación en electrónica de control ya presente; se requiere actualización en control predictivo basado en la nube y sensórica IoT de cadena de frío."
-      }
-    },
-    {
-      "id": "T08",
-      "name": "Semiconductores de potencia de banda ancha prohibida (GaN y SiC)",
-      "nameLines": [
-        "Semiconductores de",
-        "Potencia GaN y SiC"
-      ],
-      "code": "L08",
-      "sectorId": "D2",
-      "ringId": "trial",
-      "angleOff": 20,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 7
-      },
-      "description": "Semiconductores de potencia de banda ancha prohibida GaN/SiC: mercado GaN creciendo ~42% anual; tecnología transversal a potencia industrial, electromovilidad y consumo.",
-      "metadata": {
-        "impact": "Alto",
-        "horizon": "Corto (1-3 años)",
-        "sublines": [
-          "Transistores de nitruro de galio (GaN) para conversión de potencia de alta eficiencia",
-          "Semiconductores de carburo de silicio (SiC) para aplicaciones de alta tensión (electromovilidad, redes)",
-          "Fuentes de alimentación conmutadas (SMPS) de nueva generación basadas en GaN/SiC"
-        ],
-        "tendencias": "ALZA (TRL 6-9 según aplicación; SMPS de silicio ya en TRL 9, SMPS basados en GaN de alta eficiencia —superior a 99%— en TRL 6-8). El mercado de GaN de potencia crecerá a una tasa anual compuesta cercana al 42%, de USD 355 millones en 2024 a USD 3.000 millones en 2030. Principal barrera: brecha de precio entre componentes GaN/SiC y silicio convencional para fabricantes de bajo costo. IMPLICACIÓN CEET: Brecha ALTA. Tecnología habilitadora transversal a potencia industrial, electromovilidad y consumo; formación actual centrada en silicio convencional."
-      }
-    },
-    {
-      "id": "T09",
-      "name": "Baterías de estado sólido y almacenamiento energético de próxima generación",
-      "nameLines": [
-        "Baterías de Estado Sólido"
-      ],
-      "code": "L09",
-      "sectorId": "D2",
-      "ringId": "assess",
-      "angleOff": 0,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 5
-      },
-      "description": "Baterías de estado sólido: electrolitos sólidos de mayor densidad energética y seguridad térmica, con comercialización proyectada hacia 2027-2028.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Medio (3-5 años)",
-        "sublines": [
-          "Electrolitos sólidos como alternativa a los electrolitos líquidos de las baterías de ion-litio",
-          "Mayor densidad energética y seguridad térmica para electromovilidad",
-          "Almacenamiento estacionario de próxima generación para redes con alta penetración renovable"
-        ],
-        "tendencias": "SEÑAL DÉBIL EN TRANSICIÓN A EMERGENTE (TRL medio, horizonte medio 2027-2028). Comercialización proyectada hacia 2027-2028 según la Agencia Internacional de Energía; varios fabricantes automotrices anuncian plantas piloto. Principal barrera: costo de manufactura y escalamiento de procesos de producción con electrolito sólido. IMPLICACIÓN CEET: Brecha MODERADA (monitoreo activo). Horizonte medio; se recomienda incorporar fundamentos en programas de electromovilidad y potencia con antelación a su comercialización plena."
-      }
-    },
-    {
-      "id": "T10",
-      "name": "Refrigerantes de próxima generación y calendario regulatorio ambiental",
-      "nameLines": [
-        "Refrigerantes de Próxima",
-        "Generación"
-      ],
-      "code": "L10",
-      "sectorId": "D2",
-      "ringId": "adopt",
-      "angleOff": -15,
-      "labelDy": -8,
-      "labelDx": 60,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 9
-      },
-      "description": "Refrigerantes de próxima generación: transición regulatoria del Protocolo de Montreal/Enmienda de Kigali hacia refrigerantes naturales, con calendario ya vigente en Colombia.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-2 años)",
-        "sublines": [
-          "Transición de refrigerantes fluorados de alto GWP (HFC) hacia refrigerantes naturales (NH3, CO2, hidrocarburos)",
-          "Refrigerantes HFO de bajo GWP y mezclas A2L de baja inflamabilidad",
-          "Instrumentación de seguridad y detección de fugas para refrigerantes inflamables o tóxicos"
-        ],
-        "tendencias": "ALZA de origen regulatorio (TRL 7-9 según refrigerante, en fase de estandarización en mercados en desarrollo). El Protocolo de Montreal y su Enmienda de Kigali (vigente desde el 1 de enero de 2019) imponen una reducción superior al 80% de la producción y consumo de HFC en 30 años; la actualización 2022 de la norma IEC 60335-2-40 elevó el límite de carga de propano de 340 g a 988 g. La adopción de CO2 transcrítico creció 28% en Norteamérica solo en 2025. Principal barrera: necesidad de recalificación técnica en manejo seguro de refrigerantes inflamables o tóxicos. IMPLICACIÓN CEET: Brecha ALTA. Calendario regulatorio ya vigente en Colombia (Resolución 0130 de 2024); formación en manejo seguro de refrigerantes naturales es urgente."
-      }
-    },
-    {
-      "id": "T11",
-      "name": "IIoT, Industria 4.0/5.0 y modernización de SCADA",
-      "nameLines": [
-        "IIoT, Industria 4.0/5.0 y",
-        "SCADA"
-      ],
-      "code": "L11",
-      "sectorId": "D3",
-      "ringId": "trial",
-      "angleOff": 21,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 7
-      },
-      "description": "Digitalización de IIoT e Industria 4.0/5.0: sensórica conectada en tiempo real, modernización de SCADA hacia la nube/el borde y gemelos digitales ciberfísicos orientados a la Industria 5.0.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-3 años)",
-        "sublines": [
-          "Sensórica y actuación conectada sobre redes 5G/TSN/OPC-UA y Ethernet-APL (capa física avanzada) para captura de datos en tiempo real",
-          "Modernización de sistemas SCADA heredados hacia arquitecturas en la nube y el borde, sobre vocabularios normalizados de IoT y gemelo digital (ISO/IEC 20924:2024) y casos de uso de manufactura inteligente (IEC TR 63283-2)",
-          "Gemelos digitales y cadenas de valor ciberfísicas orientadas a la Industria 5.0 (centralidad humana, resiliencia, sostenibilidad)"
-        ],
-        "tendencias": "ALZA FUERTE (TRL: corto plazo <3 años en grandes industrias; medio plazo 3-7 años para adopción generalizada en PYME). El estudio de Rockwell Automation (2025) reporta que el 95% de los fabricantes encuestados ya invierte o planea invertir en IA/ML en los próximos cinco años, con control de calidad como caso de uso líder. El mercado de seguridad de tecnología operativa (OT) que protege sistemas SCADA/ICS durante su modernización se proyecta en USD 58.940 millones para 2031. Se consolida además una capa de estandarización internacional conjunta (ISO/IEC/ITU-T, mapa normativo de IA/ML de agosto de 2024) sobre la que se apoya la interoperabilidad IIoT. Principal barrera: interoperabilidad de protocolos legados y coexistencia insegura entre redes OT e IT. IMPLICACIÓN CEET: Brecha ALTA. Se requiere fortalecer formación en integración IIoT-SCADA, protocolos industriales abiertos (incl. Ethernet-APL) y fundamentos de ciberseguridad OT/IT."
-      }
-    },
-    {
-      "id": "T12",
-      "name": "Mantenimiento predictivo con inteligencia artificial y aprendizaje automático",
-      "nameLines": [
-        "Mantenimiento Predictivo",
-        "con IA/ML"
-      ],
-      "code": "L12",
-      "sectorId": "D3",
-      "ringId": "assess",
-      "angleOff": 0,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 5
-      },
-      "description": "Mantenimiento predictivo con IA/ML: análisis de vibración, temperatura y corriente para predecir fallas y diagnosticar de forma remota equipo crítico industrial y biomédico.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Medio (3-5 años)",
-        "sublines": [
-          "Análisis de señales de vibración, temperatura, corriente y acústica mediante modelos de aprendizaje automático y profundo (XGBoost, LSTM, detección de anomalías)",
-          "Predicción de fallas en motores, bombas, compresores y líneas de envasado",
-          "Diagnóstico remoto de equipo crítico (biomédico, refrigeración industrial) mediante sensores IoT"
-        ],
-        "tendencias": "ALZA (TRL corto a medio plazo, 1-5 años según instrumentación disponible). El campo transita de la novedad a la consolidación comercial: el análisis de patentamiento muestra una meseta tras un pico de solicitudes en 2022. Aplicable directamente a manufactura, cadena de frío (compresores, sistemas de refrigeración) y mantenimiento de equipo biomédico crítico. Principal barrera: calidad y disponibilidad de datos históricos etiquetados y costo de instrumentación retrofit en plantas antiguas. IMPLICACIÓN CEET: Brecha MODERADA. Formación ya parcialmente cubierta por automatización industrial; requiere reforzar competencias específicas de ciencia de datos aplicada a series temporales de sensores."
-      }
-    },
-    {
-      "id": "T13",
-      "name": "Automatización con PLC y comisionamiento de Sistemas Instrumentados de Seguridad (SIS)",
-      "nameLines": [
-        "PLC y Sistemas",
-        "Instrumentados (SIS)"
-      ],
-      "code": "L13",
-      "sectorId": "D3",
-      "ringId": "adopt",
-      "angleOff": 0,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 9
-      },
-      "description": "Automatización con PLC bajo IEC 61131-3 y Sistemas Instrumentados de Seguridad (SIL, IEC 61511/61508), en evolución hacia comisionamiento virtual, IIoT y ciberseguridad OT.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-2 años)",
-        "sublines": [
-          "Programación normalizada IEC 61131-3 (ladder, SFC, ST, FBD) de controladores lógicos programables",
-          "Determinación de Nivel de Integridad de Seguridad (SIL) y ciclo de vida de seguridad funcional IEC 61511/IEC 61508",
-          "Comisionamiento virtual mediante gemelo digital e integración con IIoT"
-        ],
-        "tendencias": "ESTABLE-MADURA (TRL 9, en evolución continua). Tecnología consolidada que avanza hacia su integración con IIoT, comisionamiento virtual y ciberseguridad de tecnología operativa (IEC 62443). Horizonte de actualización corto (<3 años). Principal barrera: escasez de personal certificado en seguridad funcional y coexistencia de plataformas propietarias (Siemens, Rockwell, Schneider Electric, ABB) que dificulta la portabilidad de competencias entre fabricantes. IMPLICACIÓN CEET: Brecha BAJA-MODERADA. Formación técnica consolidada; oportunidad de actualización en comisionamiento virtual y ciberseguridad OT."
-      }
-    },
-    {
-      "id": "T14",
-      "name": "Edge AI, sistemas en chip (SoC), sensórica MEMS/NEMS y visión artificial industrial",
-      "nameLines": [
-        "Edge AI, SoC, MEMS/NEMS y",
-        "Visión"
-      ],
-      "code": "L14",
-      "sectorId": "D3",
-      "ringId": "assess",
-      "angleOff": -10,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 5
-      },
-      "description": "Edge AI en SoC (incl. TinyML), sensórica MEMS/NEMS multisensor y visión artificial de inspección de calidad, con escalamiento comercial creciente en manufactura y consumo.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Medio (3-5 años)",
-        "sublines": [
-          "Ejecución de modelos de IA en dispositivos de borde mediante SoC especializados de baja latencia, incluyendo técnicas de aprendizaje profundo ultra-comprimido (TinyML) sobre microcontroladores",
-          "Sensores y actuadores microelectromecánicos y nanoelectromecánicos (MEMS/NEMS) multisensor",
-          "Visión artificial basada en aprendizaje profundo para inspección de calidad automatizada"
-        ],
-        "tendencias": "EMERGENTE con escalamiento comercial (TRL medio plazo 3-7 años; ya comercial en automotriz, manufactura y electrónica de consumo). El mercado MEMS crece cerca de 4% anual (Bosch como líder, ~USD 2.000 millones en ingresos MEMS en 2024); el mercado de visión artificial (ya en TRL 9) se proyecta en USD 61.000 millones para 2033, con inspección y control de calidad como segmento líder. El panorama de patentes de IA generativa de la WIPO (2024) confirma una aceleración del patentamiento de hardware especializado para IA de borde, y la colección científica de MDPI Sensors sobre sensórica inteligente en Industria 5.0 (2025) documenta la convergencia activa entre MEMS/NEMS y modelos de IA embebidos. Principal barrera: restricciones de potencia y disipación térmica en el borde, y fragmentación de herramientas de despliegue de modelos. IMPLICACIÓN CEET: Brecha ALTA. Se requiere formación en despliegue de modelos de IA en microcontroladores/SoC (incl. TinyML) y en integración de sensórica MEMS con visión artificial."
-      }
-    },
-    {
-      "id": "T15",
-      "name": "Robótica industrial, drones autónomos y robots humanoides emergentes",
-      "nameLines": [
-        "Robótica, Drones y",
-        "Humanoides"
-      ],
-      "code": "L15",
-      "sectorId": "D3",
-      "ringId": "trial",
-      "angleOff": 0,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 7
-      },
-      "description": "Robótica industrial y drones ya maduros conviven con robots humanoides emergentes (IA visión-lenguaje-acción), en expansión acelerada de unidades instaladas y comercializadas.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-3 años)",
-        "sublines": [
-          "Manipuladores industriales y robots colaborativos en líneas de manufactura y empaque",
-          "Vehículos aéreos no tripulados (UAV) para inspección, agricultura de precisión y logística de última milla",
-          "Robots humanoides impulsados por modelos de IA visión-lenguaje-acción (señal débil, TRL 4-6)"
-        ],
-        "tendencias": "ALZA (TRL 8-9 en robótica y drones comerciales, ya maduros; TRL 4-6 en robots humanoides, en fase temprana de escalamiento). La capacidad instalada de robots industriales superará 5,5 millones de unidades en 2026 y se proyectan 15.000 robots humanoides comercializados ese mismo año, con precios entre USD 14.000 y 18.000 por unidad y caída acelerada. Principal barrera: calidad de datos de entrenamiento y requisitos de seguridad laboral en entornos compartidos humano-robot. IMPLICACIÓN CEET: Brecha ALTA. Formación en robótica colaborativa ya presente; se requiere anticipar competencias en IA visión-lenguaje-acción para la próxima generación de robots humanoides."
-      }
-    },
-    {
-      "id": "T16",
-      "name": "Electrónica biomédica y monitoreo wearable de salud",
-      "nameLines": [
-        "Electrónica Biomédica y",
-        "Wearables"
-      ],
-      "code": "L16",
-      "sectorId": "D4",
-      "ringId": "assess",
-      "angleOff": 2,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 5
-      },
-      "description": "Electrónica biomédica y wearables de salud: monitoreo fisiológico continuo, telemedicina y mantenimiento predictivo de equipo biomédico crítico.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Medio (3-5 años)",
-        "sublines": [
-          "Dispositivos portátiles e implantables de monitoreo fisiológico continuo con fusión multisensor",
-          "Sistemas de telemedicina con hardware remoto y entrega autónoma de insumos médicos",
-          "Mantenimiento predictivo de equipo biomédico crítico (tomógrafos, ventiladores) mediante sensores IoT",
-          "Regulación, registro sanitario y tecnovigilancia de dispositivos médicos (marco colombiano e interoperabilidad regional)",
-          "Neurotecnología: interfaces cerebro-computador (BCI) y protección de neurodatos"
-        ],
-        "tendencias": "ALZA en consolidación (TRL 7-9 en wearables comerciales; TRL 4-6 en bioelectrónica implantable multimodal con IA integrada, horizonte 3-7 años; TRL 3-5 en bioimpresión 3D e ingeniería de tejidos asistida por IA, aún en fase de investigación). El campo de patentamiento en sensores biomédicos wearables está en etapa madura, con más de 1.898 familias de patentes identificadas y un pico de solicitudes en 2021. En Colombia, la Política Nacional de Dispositivos Médicos 2024-2026 (Res. 184/2024) formaliza gobernanza, acceso, I+D+i/producción local, calidad/tecnovigilancia y evaluación de tecnologías sanitarias, sobre el marco ya vigente de registro sanitario (Decreto 4725/2005) y tecnovigilancia poscomercialización (Res. 4816/2008). Principal barrera: vacíos de seguridad por diseño en el manejo de datos fisiológicos y baja interoperabilidad entre fabricantes, confirmada para América Latina por el estudio regional de Minsait (2020). IMPLICACIÓN CEET: Brecha MODERADA-ALTA. Se requiere reforzar formación en mantenimiento predictivo de equipo biomédico, en interoperabilidad de dispositivos conectados de salud y en el marco regulatorio colombiano de tecnovigilancia."
-      }
-    },
-    {
-      "id": "T17",
-      "name": "Aviónica embebida, radar y sistemas aeroespaciales/no tripulados",
-      "nameLines": [
-        "Aviónica, Radar y Sistemas",
-        "No Tripulados"
-      ],
-      "code": "L17",
-      "sectorId": "D4",
-      "ringId": "assess",
-      "angleOff": -12,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 5
-      },
-      "description": "Aviónica embebida y radar aeroespacial: aviónica modular integrada y COTS ya operacionales; nichos emergentes en enjambres de drones y nanosatélites.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Medio (3-5 años)",
-        "sublines": [
-          "Aviónica modular integrada (IMA) y componentes comerciales de bajo costo (COTS) endurecidos",
-          "Radar de apertura sintética y arreglos en fase para vigilancia y control de tráfico aéreo",
-          "Miniaturización de aviónica para pequeños satélites (CubeSats) con endurecimiento a radiación por diseño"
-        ],
-        "tendencias": "ALZA con vectores emergentes (TRL 6-9 en aviónica modular integrada y componentes COTS, ya operacionales; TRL 4-7 en enjambres de drones y aviónica de nanosatélites con IA embarcada, horizonte 3-8 años). Los presupuestos espaciales europeos crecieron 12% hasta 13.500 millones de euros en 2025; el mercado global de radar se valora en USD 40.100 millones en 2024. Principal barrera: endurecimiento a radiación para entornos espaciales y ciclos de certificación aeroespacial prolongados. IMPLICACIÓN CEET: Brecha ALTA. Campo de alta especialización con escasa oferta formativa regional; oportunidad de nicho para el CEET."
-      }
-    },
-    {
-      "id": "T18",
-      "name": "Sistemas de radar distribuido y enjambres de drones ante obsolescencia del radar centralizado",
-      "nameLines": [
-        "Radar Distribuido y",
-        "Enjambres de Drones"
-      ],
-      "code": "L18",
-      "sectorId": "D4",
-      "ringId": "monitor",
-      "angleOff": -5,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 2
-      },
-      "description": "Radar distribuido y enjambres de drones como respuesta a la obsolescencia del radar centralizado; señal débil emergente en el segmento defensa/aeroespacial.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Largo (5-10 años)",
-        "sublines": [
-          "Redes de radar distribuido como respuesta a entornos electromagnéticos disputados",
-          "Enjambres de drones coordinados para vigilancia y defensa",
-          "Fusión de datos multiplataforma en tiempo real para detección distribuida"
-        ],
-        "tendencias": "SEÑAL DÉBIL EMERGENTE (TRL temprano-medio). Respuesta tecnológica a la obsolescencia del radar centralizado en entornos electromagnéticos disputados, documentada como barrera dentro de la línea L17. Principal barrera: complejidad de coordinación multiplataforma y requisitos de comunicación segura de baja latencia entre unidades. IMPLICACIÓN CEET: Brecha BAJA (monitoreo). Segmento de defensa/aeroespacial altamente especializado; se recomienda monitoreo antes de definir oferta formativa."
-      }
-    },
-    {
-      "id": "T19",
-      "name": "Electrónica automotriz avanzada: arquitecturas centralizadas/zonales, ADAS y navegación",
-      "nameLines": [
-        "Electrónica Automotriz:",
-        "ADAS y Zonal"
-      ],
-      "code": "L19",
-      "sectorId": "D4",
-      "ringId": "trial",
-      "angleOff": 0,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 7
-      },
-      "description": "Electrónica automotriz avanzada: migración hacia arquitecturas zonales de vehículo definido por software y ADAS con fusión de sensores; transformación acelerada del sector.",
-      "metadata": {
-        "impact": "Disruptivo",
-        "horizon": "Corto (1-3 años)",
-        "sublines": [
-          "Migración de arquitecturas ECU distribuidas hacia arquitecturas centralizadas/zonales de vehículo definido por software",
-          "Sistemas ADAS con fusión de sensores radar/LiDAR/cámara/ultrasonido (niveles SAE J3016)",
-          "Navegación satelital multi-constelación (GPS/GNSS) y modernización de señalización ferroviaria y de tráfico aéreo"
-        ],
-        "tendencias": "ALZA en transformación acelerada (TRL 8-9 en ECU y ADAS de nivel 1-2, ya comerciales; TRL 5-7 en arquitecturas zonales y conducción de niveles 3-4, horizonte 3-7 años). La arquitectura zonal reduce el cableado entre 40% y 60% frente a los 60-100 ECU tradicionales; el mercado de controladores de dominio automotriz crecerá de USD 8.680 a USD 14.290 millones (2026-2034); el de semiconductores automotrices se proyecta en USD 132.000 millones para 2030. Principal barrera: certificación de seguridad funcional (ISO 26262) y costo de sensores LiDAR de alta resolución. IMPLICACIÓN CEET: Brecha ALTA. Transformación acelerada del sector automotriz demanda actualización curricular urgente en electrónica de vehículo definido por software."
-      }
-    },
-    {
-      "id": "T20",
-      "name": "Radar automotriz de terahercios de próxima generación",
-      "nameLines": [
-        "Radar Automotriz de",
-        "Terahercios"
-      ],
-      "code": "L20",
-      "sectorId": "D4",
-      "ringId": "monitor",
-      "angleOff": 7,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 2
-      },
-      "description": "Radar automotriz de terahercios de próxima generación, con resolución hasta 20 veces mayor; aún en fase de validación con fabricantes hacia 2028.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Largo (5-10 años)",
-        "sublines": [
-          "Radares de terahercios (0.1-10 THz) de mayor resolución que el radar automotriz convencional",
-          "Detección de objetos de baja sección transversal y clasificación fina de obstáculos",
-          "Integración con sistemas de fusión sensorial ADAS de nueva generación"
-        ],
-        "tendencias": "SEÑAL DÉBIL EMERGENTE (TRL temprano, en pruebas con fabricantes hacia 2028). Resolución hasta 20 veces mayor que el radar automotriz convencional; tecnología aún en fase de validación con fabricantes de vehículos, relacionada directamente con la línea L19. Principal barrera: costo de componentes de radiofrecuencia de terahercios y ausencia de estandarización. IMPLICACIÓN CEET: Brecha BAJA (monitoreo). Horizonte de mediano a largo plazo; se recomienda vigilancia continua vinculada a L19."
-      }
-    },
-    {
-      "id": "T21",
-      "name": "Electrónica de consumo conectada: fuentes de alimentación eficientes, conectividad integrada y electrodomésticos inteligentes",
-      "nameLines": [
-        "Electrónica de Consumo",
-        "Conectada"
-      ],
-      "code": "L21",
-      "sectorId": "D5",
-      "ringId": "adopt",
-      "angleOff": -26,
-      "labelDy": -8,
-      "labelDx": -60,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 9
-      },
-      "description": "Electrónica de consumo conectada: microcontroladores IoT, SMPS eficientes y protocolos Matter/Thread para hogar inteligente; certificación Thread 1.4 ya obligatoria desde 2026.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-2 años)",
-        "sublines": [
-          "Microcontroladores de bajo costo con conectividad Wi-Fi/Bluetooth Low Energy integrada para IoT de consumo",
-          "Fuentes de alimentación conmutadas (SMPS) de alta eficiencia y controladores táctiles capacitivos/hápticos",
-          "Protocolos de interoperabilidad de hogar inteligente (Matter/Thread) para resolver la fragmentación de ecosistemas propietarios",
-          "Vector emergente de electrónica flexible aplicada a superficies e interfaces de consumo (investigación activa, aún en fase temprana de comercialización)",
-          "Electrónica de climatización y refrigeración residencial: compresores inverter (variadores de frecuencia) y su extensión a sistemas VRF de escala residencial/comercial ligera",
-          "Gasodomésticos: encendido electrónico, control termostático y de llama, y sensores de detección de fugas de gas"
-        ],
-        "tendencias": "ALZA con aceleración por interoperabilidad (TRL 9 en microcontroladores conectados y SMPS de silicio, ya comerciales a gran escala; TRL 6-8 en SMPS basados en GaN y certificación Matter/Thread de nueva generación, horizonte 2027-2030). Matter 1.5 incorporó soporte de cámaras en 2026 y Thread 1.4 es obligatorio para certificación de nuevos border routers desde enero de 2026, con más de 750 productos ya certificados; la colección temática de Nature sobre electrónica flexible en el marco de Industria 5.0 (2024) documenta además un vector emergente de superficies e interfaces de consumo flexibles. Principal barrera: persistencia de ecosistemas propietarios pese a Matter/Thread; en climatización residencial, la electrónica inverter comparte base tecnológica (variadores de frecuencia) con la electrónica de potencia industrial de D2, lo que exige coordinar contenidos formativos entre ambos direccionadores; en gasodomésticos, persiste heterogeneidad regulatoria entre mercados sobre certificación de sensores de seguridad de gas. IMPLICACIÓN CEET: Brecha MODERADA-ALTA. Formación en electrónica de consumo ya presente; se requiere actualización en protocolos de interoperabilidad de hogar inteligente, y refuerzo en electrónica de compresores inverter/VRF residencial y en electrónica de seguridad de gasodomésticos."
-      }
-    },
-    {
-      "id": "T22",
-      "name": "Electrónica de entretenimiento y contenido digital: GPUs y pantallas de próxima generación",
-      "nameLines": [
-        "Entretenimiento: GPUs y",
-        "Pantallas"
-      ],
-      "code": "L22",
-      "sectorId": "D5",
-      "ringId": "adopt",
-      "angleOff": -10,
-      "labelDx": -60,
-      "maturity": {
-        "scaleId": "trl",
-        "value": 9
-      },
-      "description": "Electrónica de entretenimiento: GPUs con IA para renderizado en tiempo real y pantallas OLED/MicroLED de próxima generación, con vectores emergentes de renderizado neuronal.",
-      "metadata": {
-        "impact": "Medio",
-        "horizon": "Corto (1-2 años)",
-        "sublines": [
-          "Unidades de procesamiento gráfico (GPU) con núcleos dedicados de IA para renderizado en tiempo real",
-          "Pantallas OLED y MicroLED de próxima generación de alto brillo y densidad de píxeles",
-          "Cámaras de cine digital profesional y consolas de mezcla de audio digital"
-        ],
-        "tendencias": "ALZA con vectores emergentes de IA generativa (TRL 9 en GPU de consumo, consolas y paneles OLED comerciales; TRL 6-8 en MicroLED y renderizado neuronal en tiempo real, horizonte 3-7 años). El segmento de servidores GPU se proyecta en USD 1.545.200 millones para 2033 (CAGR ~31,5%); el mercado de pantallas OLED se proyecta en USD 191.860 millones para 2033; paneles QD-OLED alcanzaron 4.500 nits de brillo pico en 2026. Principal barrera: alto consumo energético y costo de GPU de gama alta, y concentración de fabricación de paneles OLED/MicroLED (Samsung Display y LG Display concentran más del 69% de ingresos globales). IMPLICACIÓN CEET: Brecha MODERADA. Formación en electrónica de consumo audiovisual con oportunidad de actualización en renderizado asistido por IA."
-      }
-    },
-    {
-      "id": "T23",
-      "name": "Ciberseguridad por diseño y actualización remota (OTA) de dispositivos de consumo conectados",
-      "nameLines": [
-        "Ciberseguridad por Diseño",
-        "y OTA"
-      ],
-      "code": "L23",
-      "sectorId": "D5",
-      "ringId": "adopt",
-      "angleOff": 9,
-      "labelDy": -26,
-      "labelDx": 60,
+      "angleOff": 38,
+      "labelDy": -18,
+      "labelDx": 80,
       "maturity": {
         "scaleId": "trl",
         "value": 8
       },
-      "description": "Ciberseguridad por diseño y actualización OTA de dispositivos de consumo conectados, impulsada por el Cyber Resilience Act de la Unión Europea; requisito transversal emergente.",
+      "description": "Los microcontroladores de 32 bits con conectividad integrada y la mensajería de publicación/suscripción son la plataforma dominante; selección de SoC heterogéneos por optimización multicriterio y SoC con lógica reconfigurable.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Firmware para dispositivos de borde: sistemas de tiempo real, periféricos y comunicaciones",
+          "Selección e integración de plataformas embebidas heterogéneas",
+          "Aceleración de algoritmos en lógica reconfigurable",
+          "Gestión de energía y recolección energética en sistemas de ultra-bajo consumo",
+          "Seguridad de hardware y firmware: raíz de confianza, autenticación y arranque seguro"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). Los microcontroladores de 32 bits con conectividad integrada y la mensajería de publicación/suscripción son la plataforma dominante (Gurumurthy et al., 2024; Muusha y Mathaba, 2021; Oliveira et al., 2024); selección de SoC heterogéneos por optimización multicriterio y SoC con lógica reconfigurable (Krishnamoorthy et al., 2021; Meribout et al., 2022; Nieto et al., 2026); aceleración en FPGA (Babu y Parthasarathy, 2022; Filgueras et al., 2023); gestión de energía en embebidos (CIDEI, 2024a); elementos de autenticación criptográfica y PUF (CIDEI, 2024b; PatSnap Insights Team, 2026a). Principal barrera: Fragmentación de plataformas y herramientas de fabricantes; la seguridad de firmware todavía no se enseña de forma sistemática. IMPLICACIÓN CEET: Brecha MODERADA. Cobertura fuerte en 224201 (competencia de firmware); débil en 224204, que no tiene competencia de firmware. Fuentes (APA 7): (Babu y Parthasarathy, 2022; CIDEI, 2024a, 2024b; Filgueras et al., 2023; Gurumurthy et al., 2024; Krishnamoorthy et al., 2021; Meribout et al., 2022; Muusha y Mathaba, 2021; Nieto et al., 2026; Oliveira et al., 2024; PatSnap Insights Team, 2026a)."
+      }
+    },
+    {
+      "id": "T04",
+      "name": "Inteligencia artificial embebida y procesamiento en el borde",
+      "nameLines": [
+        "IA Embebida en el Borde"
+      ],
+      "code": "L04",
+      "sectorId": "D1",
+      "ringId": "trial",
+      "angleOff": -8,
+      "labelDy": -18,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Modelos cuantizados ejecutados en microcontroladores de menos de 512 KB de SRAM; una cuarta parte de los ingresos de procesadores de IA vendrá de dispositivos de borde; visión embebida en tiempo real.",
       "metadata": {
         "impact": "Alto",
-        "horizon": "Corto (1-2 años)",
+        "horizon": "0-12 meses / 1-3 años",
         "sublines": [
-          "Ciberseguridad por diseño (security by design) exigida por marcos regulatorios de nueva generación para dispositivos conectados",
-          "Actualización de firmware sobre el aire (OTA) para gestión del ciclo de vida de seguridad de dispositivos IoT de consumo",
-          "Gestión de identidad y autenticación de dispositivos en ecosistemas de hogar inteligente"
+          "Aprendizaje automático en microcontroladores de ultra-bajo consumo (compresión, cuantización y despliegue)",
+          "Visión artificial embebida en tiempo real",
+          "Cadenas de herramientas y ciclo de vida de modelos en el borde",
+          "Aceleradores de inferencia dedicados en dispositivos de borde"
         ],
-        "tendencias": "ALZA de origen regulatorio (TRL 6-8, en despliegue progresivo). La Unión Europea adoptó el Reglamento de Ciberresiliencia (Cyber Resilience Act, 2024), que exige requisitos de ciberseguridad por diseño y de actualización a lo largo del ciclo de vida de productos con elementos digitales, con entrada en vigor escalonada de sus obligaciones; los protocolos de interoperabilidad de hogar inteligente (Matter/Thread, línea L21) incorporan igualmente requisitos crecientes de seguridad de dispositivo. Principal barrera: costo adicional de cumplimiento para fabricantes de bajo costo y fragmentación regulatoria entre mercados. IMPLICACIÓN CEET: Brecha ALTA. Requisito transversal emergente sobre toda la línea de consumo conectado (L21); formación en ciberseguridad de dispositivos IoT aún incipiente."
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 0-12 meses / 1-3 años; impacto Alto). Modelos cuantizados ejecutados en microcontroladores de menos de 512 KB de SRAM (Alajlan y Ibrahim, 2022; CIDEI, 2024b; Saha et al., 2022); una cuarta parte de los ingresos de procesadores de IA vendrá de dispositivos de borde (RISC-V International, 2025b); visión embebida en tiempo real (Leon et al., 2023; Meribout et al., 2022); cadenas de herramientas de despliegue (Sipola et al., 2022); aceleradores y optimización hardware/software patentados (Deepika y Arunachalam, 2025; PatSnap Insights Team, 2026a; SENA Red de Electrónica, 2026a). Divergencia: Deloitte sostiene que la inferencia compleja seguirá en centros de datos (Stewart et al., 2025), mientras WEF y SURF prevén descentralización (Knol et al., 2025; World Economic Forum, 2025b). Principal barrera: Restricciones de potencia y disipación en el borde; fragmentación de herramientas de despliegue. IMPLICACIÓN CEET: Brecha CRÍTICA. Solo 224201 tiene base de firmware en SoC/FPGA; ningún programa trabaja el despliegue de modelos. Fuentes (APA 7): (ABI Research, 2024; Alajlan y Ibrahim, 2022; Chang, 2026; CIDEI, 2024b; Deepika y Arunachalam, 2025; ISO/IEC/ITU-T Standardization Programme Coordination Group, 2024; Knol et al., 2025; Leon et al., 2023; Meribout et al., 2022; Oliveira et al., 2024; OpenAI, 2026; PatSnap Insights Team, 2026a; RISC-V International, 2025a, 2025b; Saha et al., 2022; SENA Red de Electrónica, 2026a; Sipola et al., 2022; Somvanshi et al., 2025; Stewart et al., 2025; World Economic Forum, 2025b)."
+      }
+    },
+    {
+      "id": "T05",
+      "name": "Sensórica avanzada y computación no convencional",
+      "nameLines": [
+        "Sensórica Avanzada y",
+        "Cómputo No Convencional"
+      ],
+      "code": "L05",
+      "sectorId": "D1",
+      "ringId": "monitor",
+      "angleOff": 0,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 2
+      },
+      "description": "Procesamiento en píxel y en memoria; industria del memristor y cómputo neuromórfico; MEMS y sensores flexibles; electrónica flexible y almacenamiento; sensores multiespectrales y chips olfativos neuromórficos.",
+      "metadata": {
+        "impact": "Medio (monitoreo)",
+        "horizon": "3-5 / 5-10 años",
+        "sublines": [
+          "Cómputo en el sensor y cerca del sensor",
+          "Dispositivos memristivos y computación neuromórfica",
+          "Microsistemas electromecánicos y sensores flexibles",
+          "Electrónica flexible e impresa y almacenamiento energético flexible",
+          "Percepción multiespectral y química bioinspirada en el chip",
+          "Sensórica cuántica aplicada (señal débil)"
+        ],
+        "tendencias": "SEÑAL DÉBIL EMERGENTE (TRL 1-3; fase MONITOREAR, horizonte 3-5 / 5-10 años; impacto Medio (monitoreo)). Procesamiento en píxel y en memoria (Baek et al., 2025; Datta et al., 2022); industria del memristor y cómputo neuromórfico (Abunahla et al., 2020; Lanza et al., 2025; World Economic Forum, 2025b); MEMS y sensores flexibles (X. Chen, Luo, et al., 2023; Esashi, 2021; Wang et al., 2025); electrónica flexible y almacenamiento (Han et al., 2023; Yan et al., 2026); sensores multiespectrales y chips olfativos neuromórficos (Devnath et al., 2026; Zhao et al., 2025); la convocatoria ColombIA Inteligente 2026 financia proyectos en tecnologías cuánticas (MinCiencias, 2026). Principal barrera: Inmadurez de herramientas y estándares; costo y falta de cadena de valor local. IMPLICACIÓN CEET: Brecha BAJA (monitoreo). Vigilancia continua y semilleros SENNOVA antes de invertir en formación titulada. Fuentes (APA 7): (Abunahla et al., 2020; Baek et al., 2025; X. Chen, Luo, et al., 2023; Datta et al., 2022; Devnath et al., 2026; Dipert, 2025; Esashi, 2021; Han et al., 2023; IEEE, 2024; Lanza et al., 2025; MinCiencias, 2026; Wang et al., 2025; World Economic Forum, 2025b; Yan et al., 2026; Zhao et al., 2025)."
+      }
+    },
+    {
+      "id": "T06",
+      "name": "Diseño de tarjetas de circuito impreso",
+      "nameLines": [
+        "Diseño de Tarjetas (PCB)"
+      ],
+      "code": "L06",
+      "sectorId": "D1",
+      "ringId": "trial",
+      "angleOff": 20,
+      "labelDy": -18,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Captura esquemática y diseño en la nube con asistentes de IA, y agentes que automatizan el análisis de integridad de señal; SI/PI y co-diseño ECAD/MCAD; gemelo digital del producto.",
+      "metadata": {
+        "impact": "Alto",
+        "horizon": "0-12 meses / 1-3 años",
+        "sublines": [
+          "Diseño de tarjetas asistido por IA y en plataformas colaborativas en la nube",
+          "Integridad de señal y potencia, compatibilidad electromagnética y co-diseño electromecánico",
+          "Diseño para manufactura y gemelo digital del producto electrónico",
+          "Tarjetas flexibles, rígido-flexibles y de alta densidad de interconexión",
+          "Ingeniería inversa y generación automática de esquemáticos"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 0-12 meses / 1-3 años; impacto Alto). Captura esquemática y diseño en la nube con asistentes de IA, y agentes que automatizan el análisis de integridad de señal (Manukovsky et al., 2026; Stepas, s. f.); SI/PI y co-diseño ECAD/MCAD (Siemens EDA, s. f.-f, s. f.-g); gemelo digital del producto (Siemens EDA, s. f.-g); generación automática de esquemáticos e ingeniería inversa (Koblah et al., 2023; Yang et al., 2025); PCB flexibles con crecimiento hacia 2030 (USD 23.800 a 50.800 millones; cifra por confirmar con fuente primaria); retiro de Autodesk Eagle en 2026 (por confirmar con fuente primaria). Principal barrera: Descontinuación de herramientas heredadas; costo de licencias de alta gama. IMPLICACIÓN CEET: Brecha MODERADA. Diseño de PCB consolidado en 224201 y 224204; falta actualizar hacia herramientas con IA, alta velocidad y tarjetas flexibles. Fuentes (APA 7): (Koblah et al., 2023; Manukovsky et al., 2026; Shuaibu et al., 2025; Siemens EDA, s. f.-f, s. f.-g; Stepas, s. f.; Yang et al., 2025)."
+      }
+    },
+    {
+      "id": "T07",
+      "name": "Manufactura, ensamble e inspección de tarjetas electrónicas",
+      "nameLines": [
+        "Manufactura y Ensamble de",
+        "Tarjetas"
+      ],
+      "code": "L07",
+      "sectorId": "D1",
+      "ringId": "adopt",
+      "angleOff": 24,
+      "labelDy": -32,
+      "labelDx": 40,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "Detectores con atención superan 95 % de precisión y reconocen 32 clases de componentes en tiempo real; taxonomía de 45 defectos; reflujo al vacío y apilado de ensambles en un solo reflujo (patentes); Six Sigma en soldadura.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Inspección óptica automatizada y detección de defectos con visión artificial y aprendizaje profundo",
+          "Ensamble de montaje superficial e inserción, soldadura por reflujo y apilado de ensambles",
+          "Optimización y control estadístico de procesos de soldadura y ensamble",
+          "Automatización de la fabricación de prototipos (taladrado, ruteo y trayectorias)",
+          "Manufactura aditiva de electrónica"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). Detectores con atención superan 95 % de precisión y reconocen 32 clases de componentes en tiempo real; taxonomía de 45 defectos (Chen et al., 2022; X. Chen, Wu, et al., 2023; Koblah et al., 2023; Ling et al., 2023; Ling y Mat Isa, 2023; Ural y Sezen, 2024); reflujo al vacío y apilado de ensambles en un solo reflujo (patentes) (SENA Red de Electrónica, 2026a); Six Sigma en soldadura (Jarupeng y Chutima, 2024); taladrado automatizado con trayectorias optimizadas por IA (Mamdouh et al., 2025); manufactura aditiva electrónica (IEEE Electronics Packaging Society, 2026; Singh y Mian, 2026). Principal barrera: Costo de equipos de inspección automatizada y de líneas de montaje de paso fino. IMPLICACIÓN CEET: Brecha MODERADA. Ensamble y reparación cubiertos en 839317, 224201 y 224204; falta la inspección automatizada con IA. Fuentes (APA 7): (Chen et al., 2022; X. Chen, Wu, et al., 2023; IEEE Electronics Packaging Society, 2026; Jarupeng y Chutima, 2024; Koblah et al., 2023; Ling et al., 2023; Ling y Mat Isa, 2023; Mamdouh et al., 2025; SENA Red de Electrónica, 2026a; Singh y Mian, 2026; Ural y Sezen, 2024)."
+      }
+    },
+    {
+      "id": "T08",
+      "name": "Electrónica sostenible y circularidad del hardware",
+      "nameLines": [
+        "Electrónica Sostenible y",
+        "Circularidad"
+      ],
+      "code": "L08",
+      "sectorId": "D1",
+      "ringId": "trial",
+      "angleOff": 0,
+      "labelDx": 80,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Métodos físicos y térmicos de desensamble y células robóticas de desmanufactura; resinas vitrímeras y sustratos biodegradables; manufactura aditiva de bajo residuo (−79 % de potencial de calentamiento).",
+      "metadata": {
+        "impact": "Medio-alto",
+        "horizon": "1-3 / 3-5 años",
+        "sublines": [
+          "Desensamble no destructivo, recuperación y reutilización de componentes",
+          "Sustratos y materiales reciclables o biodegradables para tarjetas",
+          "Manufactura de bajo residuo y huella ambiental del hardware",
+          "Gestión de residuos de hardware de alta obsolescencia (cómputo e IA)"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 1-3 / 3-5 años; impacto Medio-alto). Métodos físicos y térmicos de desensamble y células robóticas de desmanufactura (Bründl et al., 2024; Haryanto et al., 2026); resinas vitrímeras y sustratos biodegradables (Soon et al., 2024; Zhang et al., 2024); manufactura aditiva de bajo residuo (−79 % de potencial de calentamiento) (Harwell et al., 2025); la IA generativa acelera los residuos electrónicos y estos crecen tres veces más rápido que la población (P. Wang et al., 2024; World Health Organization, 2021). Principal barrera: Viabilidad económica de la recuperación y ausencia de cadena local de reciclaje formal. IMPLICACIÓN CEET: Brecha MODERADA. 839317 y 224204 tienen competencias de RAEE (fortaleza); falta desensamble no destructivo y recuperación de componentes. Fuentes (APA 7): (Bründl et al., 2024; Congreso de la República de Colombia, 2013; European Commission (Secretariat-General), 2025; Harwell et al., 2025; Haryanto et al., 2026; Soon et al., 2024; P. Wang et al., 2024; World Health Organization, 2021; Zhang et al., 2024)."
+      }
+    },
+    {
+      "id": "T09",
+      "name": "Dispositivos portables y monitoreo remoto de pacientes con IA",
+      "nameLines": [
+        "Portables y Monitoreo",
+        "Remoto con IA"
+      ],
+      "code": "L09",
+      "sectorId": "D2",
+      "ringId": "adopt",
+      "angleOff": -16,
+      "labelDy": -32,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "1.898 familias de patentes en sensores de salud portables, con pico en 2021: el valor migra del hardware de adquisición a los algoritmos; clasificación de estrés y estados fisiológicos con sensores de bajo costo.",
+      "metadata": {
+        "impact": "Alto",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Dispositivos vestibles multimodales para monitoreo fisiológico continuo",
+          "Aprendizaje automático para detectar estados de salud a partir de bioseñales",
+          "Textiles y fibras electrónicas para monitoreo y biorretroalimentación",
+          "Telemetría hospitalaria y monitoreo remoto con conectividad segura"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto). 1.898 familias de patentes en sensores de salud portables, con pico en 2021: el valor migra del hardware de adquisición a los algoritmos (PatSnap Insights Team, 2026b); clasificación de estrés y estados fisiológicos con sensores de bajo costo (Elgendi et al., 2025; Gedam et al., 2025; Kilungeja et al., 2025; Mentis et al., 2023); prendas con fibras electrónicas (Holgado-Terriza et al., 2026; Liu et al., 2026); telemetría respiratoria con mensajería segura (Andarevi y Iskandar, 2022); la sobrecarga de alarmas de telemetría figura entre los principales riesgos para el paciente en 2026 (ECRI Institute, 2026). Principal barrera: Vacíos de seguridad en datos fisiológicos e interoperabilidad entre fabricantes. IMPLICACIÓN CEET: Brecha ALTA. 224206 opera equipos de monitoreo, pero no tiene RA de dispositivos vestibles ni de IoMT. Fuentes (APA 7): (Andarevi y Iskandar, 2022; ECRI Institute, 2026; Elgendi et al., 2025; Gedam et al., 2025; Holgado-Terriza et al., 2026; International Electrotechnical Commission, 2020; IQVIA, 2026; Kilungeja et al., 2025; Liu et al., 2026; Mentis et al., 2023; Oficina Española de Patentes y Marcas, 2024; PatSnap Insights Team, 2026b)."
+      }
+    },
+    {
+      "id": "T10",
+      "name": "Bioinstrumentación, diagnóstico en el punto de atención y neurotecnología",
+      "nameLines": [
+        "Bioinstrumentación y",
+        "Neurotecnología"
+      ],
+      "code": "L10",
+      "sectorId": "D2",
+      "ringId": "assess",
+      "angleOff": 18,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 4
+      },
+      "description": "Neuroprótesis de lazo cerrado en SoC de consumo submicrovatio y biohíbridos neuromórficos; plataforma de diagnóstico en el punto de atención con microfluídica y visión; estimación objetiva del dolor con visión.",
+      "metadata": {
+        "impact": "Medio-alto",
+        "horizon": "1-3 / 3-5 años",
+        "sublines": [
+          "Etapas analógicas de adquisición de bioseñales de bajo ruido y aislamiento galvánico",
+          "Plataformas de diagnóstico en el punto de atención",
+          "Interfaces cerebro-computadora y neuroprótesis de lazo cerrado en el chip",
+          "Monitoreo clínico de cabecera asistido por visión artificial"
+        ],
+        "tendencias": "EMERGENTE en validación (TRL 3-5; fase EVALUAR, horizonte 1-3 / 3-5 años; impacto Medio-alto). Neuroprótesis de lazo cerrado en SoC de consumo submicrovatio y biohíbridos neuromórficos (Shin y Shoaran, 2021); plataforma de diagnóstico en el punto de atención con microfluídica y visión (Kanchan et al., 2026); estimación objetiva del dolor con visión (Pittara et al., 2025); patentes de rehabilitación EEG-EMG (Organización Mundial de la Propiedad Intelectual, 2021; SENA Red de Electrónica, 2026b); neurotecnología no invasiva y protección de neurodatos (Fundación Innovación Bankinter, 2023; Knol et al., 2025). Principal barrera: Dilemas éticos de los neurodatos; certificación sanitaria de prototipos. IMPLICACIÓN CEET: Brecha MODERADA. 224206 cubre sensores y acondicionamiento; no cubre diagnóstico en el punto de atención ni neurotecnología. Fuentes (APA 7): (Fundación Innovación Bankinter, 2023; Fundación Valle del Lili, 2026; International Electrotechnical Commission, 2020; Kanchan et al., 2026; Knol et al., 2025; Organización Mundial de la Propiedad Intelectual, 2021; Pittara et al., 2025; SENA Red de Electrónica, 2026b; Shin y Shoaran, 2021; World Economic Forum, 2025b)."
+      }
+    },
+    {
+      "id": "T11",
+      "name": "Gestión tecnológica, mantenimiento predictivo y tecnovigilancia de equipo biomédico",
+      "nameLines": [
+        "Tecnovigilancia y",
+        "Mantenimiento Biomédico"
+      ],
+      "code": "L11",
+      "sectorId": "D2",
+      "ringId": "adopt",
+      "angleOff": 0,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "El mantenimiento predictivo en salud está rezagado frente a la industria; la telemetría externa predice fallas de tomógrafos con un mes de anticipación; termografía con IA e integridad de PCB; gemelos de dispositivos.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Mantenimiento predictivo de equipo biomédico con IoT e IA",
+          "Monitoreo térmico y de integridad de tarjetas en equipos de soporte vital",
+          "Gemelos digitales de dispositivos médicos conectados",
+          "Tecnovigilancia, gestión del riesgo y seguridad del paciente",
+          "Seguridad eléctrica, ensayos recurrentes y metrología de equipo electromédico",
+          "Control de calidad y protección radiológica en equipos de radiación ionizante",
+          "Interoperabilidad y ciberseguridad de dispositivos médicos conectados"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). El mantenimiento predictivo en salud está rezagado frente a la industria; la telemetría externa predice fallas de tomógrafos con un mes de anticipación (Manchadi et al., 2024, 2023; Mohd Azrul Shazril et al., 2024; Montes-Sánchez et al., 2024; Sabah et al., 2021); termografía con IA e integridad de PCB (Laganà, 2026; Pratticò et al., 2025); gemelos de dispositivos (Sartaj et al., 2024); tecnovigilancia reactiva en IPS colombianas (Sánchez et al., 2017); marco regulatorio de registro, tecnovigilancia, política de dispositivos, radiación ionizante y habilitación (Ministerio de la Protección Social, 2005, 2008; Ministerio de Salud y Protección Social, 2019, 2024, 2025, 2026); interoperabilidad y ciberseguridad (ECRI Institute, 2026; Grupo de Estudio de Tecnologías para la Salud, 2023; ISS Solutions, 2025; Minsait, 2020). Principal barrera: IEC 60601-1 e IEC 62353 aún no están plenamente armonizadas en Colombia; calidad de los datos de mantenimiento. IMPLICACIÓN CEET: Brecha MODERADA. 224206 tiene cobertura alta en mantenimiento y normas, pero su versión data de 2009 y no incluye mantenimiento predictivo ni la Res. 1811 de 2025. Fuentes (APA 7): (ALADDIV y Standards Alliance, 2018; ECRI Institute, 2026; Grupo de Estudio de Tecnologías para la Salud, 2023; Grupo de Vigilancia Tecnológica Biomédica, 2022; International Electrotechnical Commission, 2020; International Organization for Standardization, 2016; INVIMA, 2018; ISS Solutions, 2025; Laganà, 2026; Manchadi et al., 2024, 2023; MinCiencias, 2025; MinCiencias y Departamento Nacional de Planeación, 2024; Ministerio de la Protección Social, 2005, 2008; Ministerio de Salud y Protección Social, 2019, 2024, 2025, 2026; Minsait, 2020; Mohd Azrul Shazril et al., 2024; Montes-Sánchez et al., 2024; Pratticò et al., 2025; Sabah et al., 2021; Sánchez et al., 2017; Sartaj et al., 2024)."
+      }
+    },
+    {
+      "id": "T12",
+      "name": "Sensórica, percepción y arquitecturas electrónicas vehiculares",
+      "nameLines": [
+        "Sensórica y Arquitecturas",
+        "Vehiculares"
+      ],
+      "code": "L12",
+      "sectorId": "D2",
+      "ringId": "assess",
+      "angleOff": -28,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 4
+      },
+      "description": "Fusión LiDAR/radar/cámara y segmentación LiDAR en hardware embebido; tolerancia a fallas y umbrales adaptativos; cámaras de eventos y sensado en cabina; patentes de manejo de fallas en Ethernet automotriz.",
+      "metadata": {
+        "impact": "Medio-alto",
+        "horizon": "1-3 / 3-5 años",
+        "sublines": [
+          "Fusión multisensorial y percepción en plataformas embebidas",
+          "Diagnóstico, mitigación y tolerancia a fallas en sensores de conducción",
+          "Frenado de emergencia y control de respaldo a prueba de fallas",
+          "Localización robusta con baja cobertura satelital",
+          "Arquitecturas eléctrico-electrónicas zonales y redes vehiculares de alta velocidad",
+          "Radar de nueva generación (terahercios) y percepción en cabina (señal débil)"
+        ],
+        "tendencias": "EMERGENTE en validación (TRL 3-5; fase EVALUAR, horizonte 1-3 / 3-5 años; impacto Medio-alto). Fusión LiDAR/radar/cámara y segmentación LiDAR en hardware embebido (Alsuwian et al., 2022; S. Li et al., 2021; Matos et al., 2024); tolerancia a fallas y umbrales adaptativos (Fekry et al., 2023; Harbaoui et al., 2024; Lee et al., 2022); cámaras de eventos y sensado en cabina (Imran et al., 2026; Tomy et al., 2022); patentes de manejo de fallas en Ethernet automotriz (Organización Mundial de la Propiedad Intelectual, 2024c; SENA Red de Electrónica, 2026b); arquitecturas zonales de USD 5.400 a 20.700 millones (2026-2035) (Global Market Insights, 2026) y radar de terahercios en vehículos hacia 2028 (Moore, 2025). Principal barrera: Certificación de seguridad funcional (ISO 26262) y costo de sensores; no hay industria automotriz electrónica relevante en la región. IMPLICACIÓN CEET: Brecha ALTA. Ningún programa del área cubre electrónica vehicular. Fuentes (APA 7): (Alsuwian et al., 2022; Fekry et al., 2023; Fortune Business Insights, 2026a; Global Market Insights, 2026; Grand View Research, 2025d, 2026a, 2026d; Harbaoui et al., 2024; Imran et al., 2026; International Organization for Standardization, 2018; Lee et al., 2022; S. Li et al., 2021; Matos et al., 2024; Moore, 2025; Organización Mundial de la Propiedad Intelectual, 2024c; SAE International, 2021; SENA Red de Electrónica, 2026b; Signal Integrity Journal, 2025; Tomy et al., 2022)."
+      }
+    },
+    {
+      "id": "T13",
+      "name": "Electrónica para movilidad eléctrica: gestión de baterías de tracción",
+      "nameLines": [
+        "Baterías de Tracción y BMS"
+      ],
+      "code": "L13",
+      "sectorId": "D2",
+      "ringId": "trial",
+      "angleOff": 0,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Mercado de BMS de USD 13.640 a 51.780 millones (2025-2034), con 71,4 % en Asia-Pacífico; filtros de Kalman adaptativos con redes recurrentes; balanceo activo con 89,85 % de eficiencia; caracterización de baterías de tracción.",
+      "metadata": {
+        "impact": "Alto",
+        "horizon": "0-12 meses / 1-3 años",
+        "sublines": [
+          "Estimación de estados de la batería con modelos e IA",
+          "Balanceo activo y ecualización de celdas",
+          "Predicción de vida útil remanente y gestión térmica",
+          "Diagnóstico de alto voltaje y seguridad funcional del tren de tracción",
+          "Gestión inalámbrica de baterías y pasaporte digital de batería"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 0-12 meses / 1-3 años; impacto Alto). Mercado de BMS de USD 13.640 a 51.780 millones (2025-2034), con 71,4 % en Asia-Pacífico (Lumenci Team, 2026); filtros de Kalman adaptativos con redes recurrentes (Ghazali et al., 2025); balanceo activo con 89,85 % de eficiencia (Krishna et al., 2024; Sultan et al., 2025); caracterización de baterías de tracción (Malozyomov et al., 2024); patentes de diagnóstico de alto voltaje (SENA Red de Electrónica, 2026b); pasaporte digital y circularidad de baterías (European Patent Office e International Energy Agency, 2026; International Energy Agency, 2025). Principal barrera: Costo del balanceo y de la gestión térmica; estandarización incompleta de la comunicación BMS-vehículo. IMPLICACIÓN CEET: Brecha CRÍTICA. Solo hay cobertura indirecta (convertidores en 224201). Fuentes (APA 7): (Congreso de la República de Colombia, 2019a; European Patent Office e International Energy Agency, 2026; Ghazali et al., 2025; International Energy Agency, s. f.-a, 2025, 2026a; Krishna et al., 2024; Lumenci Team, 2026; Malozyomov et al., 2024; Michelena et al., 2023; SENA Red de Electrónica, 2026b; Sultan et al., 2025)."
+      }
+    },
+    {
+      "id": "T14",
+      "name": "Aviónica, sistemas aéreos no tripulados y radar",
+      "nameLines": [
+        "Aviónica, UAS y Radar"
+      ],
+      "code": "L14",
+      "sectorId": "D2",
+      "ringId": "assess",
+      "angleOff": 0,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 4
+      },
+      "description": "Control pasivo ante pérdida de hasta tres rotores y asignación dinámica de control; navegación sin GNSS con grafos de factores y redes informadas por la física; aprendizaje por refuerzo; enjambres con humano en el lazo.",
+      "metadata": {
+        "impact": "Medio-alto",
+        "horizon": "1-3 / 3-5 años",
+        "sublines": [
+          "Control tolerante a fallas en actuadores y rotores",
+          "Navegación integrada en entornos sin señal satelital",
+          "Control inteligente basado en aprendizaje por refuerzo",
+          "Operación coordinada de enjambres y radar distribuido",
+          "Aviónica de pequeños satélites y electrónica tolerante a radiación"
+        ],
+        "tendencias": "EMERGENTE en validación (TRL 3-5; fase EVALUAR, horizonte 1-3 / 3-5 años; impacto Medio-alto). Control pasivo ante pérdida de hasta tres rotores y asignación dinámica de control (Ke et al., 2023; Wang et al., 2023); navegación sin GNSS con grafos de factores y redes informadas por la física (Fekry et al., 2023; Ye et al., 2023); aprendizaje por refuerzo (Din et al., 2023); enjambres con humano en el lazo (L. Chen et al., 2023; Crupi et al., 2026; Stewart et al., 2025); SoC tolerantes a radiación e IA en órbita (European Space Agency, 2026; NASA Ames Research Center, 2026; RISC-V International, 2025b). Principal barrera: Endurecimiento a radiación y ciclos de certificación aeroespacial prolongados. IMPLICACIÓN CEET: Brecha ALTA. Campo de nicho sin cobertura curricular; oportunidad de formación complementaria. Fuentes (APA 7): (L. Chen et al., 2023; Crupi et al., 2026; Din et al., 2023; European Space Agency, 2026; Fekry et al., 2023; Fortune Business Insights, 2026c; Grand View Research, 2025d, 2026b; Ke et al., 2023; NASA Ames Research Center, 2026; RISC-V International, 2025b; Stewart et al., 2025; Wang et al., 2023; Ye et al., 2023)."
+      }
+    },
+    {
+      "id": "T15",
+      "name": "Conversión de potencia: variadores, cargadores de vehículos y semiconductores de banda prohibida amplia",
+      "nameLines": [
+        "Conversión de Potencia y",
+        "GaN/SiC"
+      ],
+      "code": "L15",
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": 22,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Variadores certificados IEC 61800-5-1:2022; cargadores a bordo y de carga rápida, topologías bidireccionales para vehículo-red; transición acelerada a GaN y SiC; convertidores de alta ganancia.",
+      "metadata": {
+        "impact": "Alto",
+        "horizon": "0-12 meses / 1-3 años",
+        "sublines": [
+          "Accionamientos y variadores de frecuencia con regeneración de energía",
+          "Cargadores de vehículos eléctricos a bordo y externos con flujo bidireccional",
+          "Dispositivos semiconductores de potencia de banda prohibida amplia",
+          "Convertidores de alta ganancia para integración de renovables",
+          "Validación de controladores de potencia con hardware en el lazo"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 0-12 meses / 1-3 años; impacto Alto). Variadores certificados IEC 61800-5-1:2022 (Danfoss Drives A/S, 2023); cargadores a bordo y de carga rápida, topologías bidireccionales para vehículo-red (Acharige et al., 2023; Ali et al., 2023; Barman et al., 2023; Wouters y Martinez, 2023; Zentani et al., 2024); transición acelerada a GaN y SiC (Buffolo et al., 2024; Nikandish, 2024); convertidores de alta ganancia (Blaabjerg et al., 2023; Lin et al., 2024); plataformas HIL/PHIL (Schmitz-Rode et al., 2022). Mercado de GaN de potencia de USD 355 a 3.000 millones (2024-2030) (Semiconductor Today, 2025) y de variadores de USD 31.400 a 48.400 millones (2026-2033) (Grand View Research, 2026f). Principal barrera: Brecha de precio entre GaN/SiC y silicio; recalificación en alta tensión. IMPLICACIÓN CEET: Brecha CRÍTICA. 224201 cubre convertidores y fuentes conmutadas en silicio; no cubre banda prohibida amplia ni carga de vehículos eléctricos. Fuentes (APA 7): (Acharige et al., 2023; Ali et al., 2023; Barman et al., 2023; Blaabjerg et al., 2023; Buffolo et al., 2024; Danfoss Drives A/S, 2023; Grand View Research, 2026f; International Energy Agency, 2025; Lin et al., 2024; Nikandish, 2024; Schmitz-Rode et al., 2022; Semiconductor Today, 2025; Wouters y Martinez, 2023; Zentani et al., 2024)."
+      }
+    },
+    {
+      "id": "T16",
+      "name": "Microrredes, almacenamiento energético y gestión de energía",
+      "nameLines": [
+        "Microrredes y",
+        "Almacenamiento"
+      ],
+      "code": "L16",
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": -34,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Control de microrredes DC e inversores formadores de red para sistemas dominados por electrónica de potencia; demanda energética de centros de datos de IA e inversión extranjera en infraestructura digital.",
+      "metadata": {
+        "impact": "Medio-alto",
+        "horizon": "1-3 / 3-5 años",
+        "sublines": [
+          "Control jerárquico y distribuido en microrredes de corriente continua",
+          "Inversores formadores de red e inercia virtual",
+          "Almacenamiento energético estacionario y baterías de próxima generación (estado sólido, señal débil)",
+          "Monitoreo no intrusivo de cargas y medición inteligente"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 1-3 / 3-5 años; impacto Medio-alto). Control de microrredes DC e inversores formadores de red para sistemas dominados por electrónica de potencia (Al-Ismail, 2024; Blaabjerg et al., 2023; Khan et al., 2024); demanda energética de centros de datos de IA e inversión extranjera en infraestructura digital (Colombia, USD 3.053 millones, 2020-2024) (CEPAL, 2025b; McKinsey & Company, 2026); desagregación no intrusiva de cargas en SoC (Nieto et al., 2026); baterías estructurales (World Economic Forum, 2025b). Comercialización de baterías de estado sólido hacia 2027-2028 (por confirmar con fuente primaria). Principal barrera: Integración con la red y normativa de conexión; costo del almacenamiento. IMPLICACIÓN CEET: Brecha MODERADA. Cobertura parcial (convertidores en 224201; RETIE en 224313). Fuentes (APA 7): (Al-Ismail, 2024; Blaabjerg et al., 2023; CEPAL, 2025b; Khan et al., 2024; McKinsey & Company, 2026; Nieto et al., 2026; Organización Mundial de la Propiedad Intelectual, 2024a; Qaisar y Fang, 2025; World Economic Forum, 2025b)."
+      }
+    },
+    {
+      "id": "T17",
+      "name": "Refrigeración comercial e industrial con refrigerantes naturales y control electrónico",
+      "nameLines": [
+        "Refrigeración con",
+        "Refrigerantes Naturales"
+      ],
+      "code": "L17",
+      "sectorId": "D3",
+      "ringId": "adopt",
+      "angleOff": 16,
+      "labelDy": -32,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "Kigali exige reducir más de 80 % de los HFC; Res. 0130 de 2024 con congelamiento de cupos 2024-2028 y −80 % hacia 2045; ASHRAE 15/34-2024 y clases A2L.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Control electrónico de velocidad variable en compresores, ventiladores y bombas",
+          "Electrónica de control y seguridad para refrigerantes inflamables y de alta presión",
+          "Sistemas transcríticos y de baja carga con refrigerantes naturales y recuperación de calor",
+          "Recuperación, reciclaje y regeneración de refrigerantes y cumplimiento de cupos",
+          "Sistemas de flujo de refrigerante variable con monitoreo remoto",
+          "Monitoreo electrónico de la cadena de frío y optimización de ciclos"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). Kigali exige reducir más de 80 % de los HFC; Res. 0130 de 2024 con congelamiento de cupos 2024-2028 y −80 % hacia 2045 (Congreso de la República de Colombia, 2019b; International Energy Agency, 2026b; Ministerio de Ambiente y Desarrollo Sostenible, 2024; Ministerio de Ambiente y Desarrollo Sostenible y Ministerio de Comercio, Industria y Turismo, 2024); ASHRAE 15/34-2024 y clases A2L (ASHRAE, 2024); CO2 transcrítico +28 % en Norteamérica en 2025 y mejoras de COP con refrigerantes naturales (ATMOsphere / naturalrefrigerants.com, 2026; Monteiro, 2026; Nowak, 2024); variadores en refrigeración de supermercados (−30-39 %) (Danfoss Climate Solutions, 2024); VRF con monitoreo remoto (Daikin Global, s. f.; Fortune Business Insights, 2026d; SENA Red de Electrónica, 2026c); lineamientos UTO-SENA (CEET) para R&R&R (Ministerio de Ambiente y Desarrollo Sostenible y Servicio Nacional de Aprendizaje, 2018); desescarche y válvulas de expansión electrónicas (SENA Red de Electrónica, 2026d; Vestergaard, 2021). Principal barrera: Recalificación técnica en refrigerantes inflamables y tóxicos; costo inicial de los sistemas transcríticos. IMPLICACIÓN CEET: Brecha CRÍTICA. 837501 cubre refrigerantes y eficiencia, pero sus saberes solo tratan riesgos de refrigerantes no inflamables. El CEET ya opera un centro de regeneración y un centro de entrenamiento en NH3 y CO2. Fuentes (APA 7): (ASHRAE, 2024; ATMOsphere / naturalrefrigerants.com, 2026; Congreso de la República de Colombia, 2019b; Daikin Global, s. f.; Danfoss, s. f.; Danfoss Climate Solutions, 2024; Fortune Business Insights, 2026b, 2026d; Future Market Insights, 2024; Grand View Research, 2025f; International Energy Agency, s. f.-b, 2026b; Ministerio de Ambiente y Desarrollo Sostenible, s. f., 2024; Ministerio de Ambiente y Desarrollo Sostenible y Ministerio de Comercio, Industria y Turismo, 2024; Ministerio de Ambiente y Desarrollo Sostenible y Servicio Nacional de Aprendizaje, 2018; Monteiro, 2026; Nowak, 2024; Programa de las Naciones Unidas para el Medio Ambiente, 2019; Programa de las Naciones Unidas para el Medio Ambiente, Secretaría del Ozono, 2020; SENA Red de Electrónica, 2026c, 2026d; Vestergaard, 2021)."
+      }
+    },
+    {
+      "id": "T18",
+      "name": "Diagnóstico inteligente y control tolerante a fallas en sistemas HVAC&R",
+      "nameLines": [
+        "Diagnóstico Inteligente",
+        "HVAC&R"
+      ],
+      "code": "L18",
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": 38,
+      "labelDx": -80,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Ingeniería de características y clasificadores para enfriadoras, unidades de tratamiento de aire y VRF; diagnóstico local con microcontroladores; microfugas con autocodificadores y cartas de control; control tolerante a fallas.",
+      "metadata": {
+        "impact": "Alto",
+        "horizon": "0-12 meses / 1-3 años",
+        "sublines": [
+          "Detección y diagnóstico automático de fallas con ingeniería de características y aprendizaje automático",
+          "Diagnóstico en el borde con nodos IoT autónomos",
+          "Detección temprana de microfugas de refrigerante",
+          "Control activo tolerante a fallas en sistemas de volumen de aire variable",
+          "Asistencia remota con realidad mixta y visión por computador",
+          "Calidad del aire interior y purificación electrónica"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 0-12 meses / 1-3 años; impacto Alto). Ingeniería de características y clasificadores para enfriadoras, unidades de tratamiento de aire y VRF (Alghanmi et al., 2021; Cardoso-Fernández et al., 2023; G. Li et al., 2021; Wang y Yan, 2022; Wangphithakwong et al., 2025); diagnóstico local con microcontroladores (Al-Zubedi y Jama, 2024; Gopinath et al., 2025; Sales et al., 2021); microfugas con autocodificadores y cartas de control (Kujawski et al., 2023; Mtibaa et al., 2024; Ravangard et al., 2025); control tolerante a fallas (Guo et al., 2019); realidad mixta y visión (Jiang et al., 2023; Liu et al., 2022); purificación por plasma (Guo et al., 2025). Principal barrera: Datos de falla etiquetados escasos; costo de instrumentación adicional. IMPLICACIÓN CEET: Brecha CRÍTICA. 837501 cubre el diagnóstico electrónico básico; no cubre el diagnóstico basado en datos. Fuentes (APA 7): (Al-Zubedi y Jama, 2024; Alghanmi et al., 2021; Cardoso-Fernández et al., 2023; Gopinath et al., 2025; Guo et al., 2025, 2019; Jiang et al., 2023, 2024; Kujawski et al., 2023; G. Li et al., 2021; Liu et al., 2022; Mtibaa et al., 2024; Ravangard et al., 2025; Sales et al., 2021; Wang y Yan, 2022; Wangphithakwong et al., 2025)."
+      }
+    },
+    {
+      "id": "T19",
+      "name": "Automatización y control de procesos: PLC, SIS, instrumentación y robótica",
+      "nameLines": [
+        "PLC, SIS y Robótica",
+        "Industrial"
+      ],
+      "code": "L19",
+      "sectorId": "D3",
+      "ringId": "adopt",
+      "angleOff": 0,
+      "labelDy": 28,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "IEC 61511 / IEC 61508: ciclo de vida de seguridad, SIL 1-4 y tolerancia a fallas de hardware; 5,5 millones de robots instalados en 2026 y ~15.000 humanoides; divergencia sobre el ritmo de despliegue de humanoides.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Sistemas de control industrial, instrumentación y control avanzado de procesos",
+          "Sistemas instrumentados de seguridad y seguridad funcional",
+          "Automatización programable, puesta en marcha y comisionamiento (incluido el virtual)",
+          "Robótica industrial y colaborativa con IA física (humanoides como señal débil)",
+          "Sistemas de automatización y gestión de edificios"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). IEC 61511 / IEC 61508: ciclo de vida de seguridad, SIL 1-4 y tolerancia a fallas de hardware (International Electrotechnical Commission, 2016); 5,5 millones de robots instalados en 2026 y ~15.000 humanoides; divergencia sobre el ritmo de despliegue de humanoides (Rice et al., 2026; Rowan et al., 2025; Stewart et al., 2025); cobots con sensores de torque y aprendizaje fuera de línea (patentes) (SENA Red de Electrónica, 2026d); robótica responsable (Araiza-Illan et al., 2025); control predictivo en manufactura (Ranade et al., 2024). Principal barrera: Escasez de personal certificado en seguridad funcional; plataformas propietarias. IMPLICACIÓN CEET: Brecha BAJA. Núcleo de 224313 y 224201; actualizar en comisionamiento virtual, seguridad funcional y robótica colaborativa. Fuentes (APA 7): (Araiza-Illan et al., 2025; Departamento Nacional de Planeación, 2023; Future Market Insights, 2025; International Electrotechnical Commission, 2016, 2025; International Federation of Robotics, 2025; Mordor Intelligence, 2026a; Ranade et al., 2024; Rice et al., 2026; Rockwell Automation, 2026; Rowan et al., 2025; SENA Red de Electrónica, 2026d; Stewart et al., 2025)."
+      }
+    },
+    {
+      "id": "T20",
+      "name": "IA industrial: mantenimiento predictivo, visión artificial y gemelos digitales",
+      "nameLines": [
+        "IA Industrial y Gemelos",
+        "Digitales"
+      ],
+      "code": "L20",
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": -18,
+      "labelDy": -32,
+      "labelDx": 20,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "Patentes IIoT con muestreo adaptativo y almacenamiento jerárquico; detección no supervisada de anomalías en fabricación de semiconductores; gemelos digitales de reactivos a agénticos; soporte a la decisión; Industria 5.0.",
+      "metadata": {
+        "impact": "Alto",
+        "horizon": "0-12 meses / 1-3 años",
+        "sublines": [
+          "Mantenimiento predictivo con IA y sensórica IIoT",
+          "Visión artificial para inspección y control de calidad",
+          "Gemelos digitales predictivos, prescriptivos y autónomos",
+          "Sistemas de soporte a la decisión para manufactura sostenible",
+          "Colaboración humano-máquina en la Industria 5.0"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 0-12 meses / 1-3 años; impacto Alto). Patentes IIoT con muestreo adaptativo y almacenamiento jerárquico (SENA Red de Electrónica, 2026d); detección no supervisada de anomalías en fabricación de semiconductores (Wang, 2026); gemelos digitales de reactivos a agénticos (San et al., 2026; Xin et al., 2025); soporte a la decisión (Ranade et al., 2024); Industria 5.0 (Raja Santhi y Muthuswamy, 2023; Sharma et al., 2024); IA física (Rowan et al., 2025). Mercado de visión artificial de USD 25.300 a 61.000 millones (2026-2033) (Grand View Research, 2026e). Principal barrera: Calidad y disponibilidad de datos etiquetados; costo de instrumentación retrofit. IMPLICACIÓN CEET: Brecha MODERADA. Cobertura media en 224313, 224206 y 837501; requiere ciencia de datos aplicada a series de sensores. Fuentes (APA 7): (C4IR Medellín, 2025b; Er-Ratby et al., 2025; Gartner, 2025; Grand View Research, 2026e; International Organization for Standardization e International Electrotechnical Commission, 2024; ISO/IEC/ITU-T Standardization Programme Coordination Group, 2024; Li y Li, 2025; Prunella et al., 2023; Raja Santhi y Muthuswamy, 2023; Ranade et al., 2024; Rockwell Automation, 2025, 2026; Rowan et al., 2025; San et al., 2026; SENA Red de Electrónica, 2026d; Sharma et al., 2024; Wang, 2026; World Economic Forum, 2025a; Xin et al., 2025)."
+      }
+    },
+    {
+      "id": "T21",
+      "name": "IIoT, comunicaciones industriales, SCADA y ciberseguridad OT",
+      "nameLines": [
+        "IIoT, SCADA y",
+        "Ciberseguridad OT"
+      ],
+      "code": "L21",
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": 0,
+      "labelDy": -4,
+      "labelDx": -60,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "46 % de fabricantes con incidentes de ciberseguridad; la integración IT/OT es la mayor vulnerabilidad; detección de intrusiones en SCADA con aprendizaje profundo; amenazas a gemelos digitales e IIoT.",
+      "metadata": {
+        "impact": "Alto",
+        "horizon": "0-12 meses / 1-3 años",
+        "sublines": [
+          "Redes y protocolos de comunicación industrial",
+          "Internet Industrial de las Cosas y arquitecturas borde-niebla-nube",
+          "Modernización de sistemas de supervisión y adquisición de datos",
+          "Ciberseguridad de tecnología operativa y detección de intrusiones con IA",
+          "Conectividad celular de nueva generación y satelital para operación remota"
+        ],
+        "tendencias": "ALZA en pilotaje y escalamiento (TRL 5-7; fase PROBAR, horizonte 0-12 meses / 1-3 años; impacto Alto). 46 % de fabricantes con incidentes de ciberseguridad; la integración IT/OT es la mayor vulnerabilidad (Rockwell Automation, 2026); detección de intrusiones en SCADA con aprendizaje profundo (Zakariah et al., 2025); amenazas a gemelos digitales e IIoT (Alcaraz y Lopez, 2022; Alotaibi, 2023; Patel et al., 2024); 15.000-18.000 satélites de órbita baja a finales de 2026 (Stewart et al., 2025); Plan Maestro de Gestión del Espectro y agenda CRC (Agencia Nacional del Espectro, 2023; Comisión de Regulación de Comunicaciones, 2022; CRC, 2024). Mercado de seguridad OT de USD 27.390 a 58.940 millones (2026-2031) (MarketsandMarkets, 2026). Principal barrera: Interoperabilidad de protocolos heredados; coexistencia insegura OT/IT. IMPLICACIÓN CEET: Brecha CRÍTICA. Cobertura alta en 224313; media en 224201; sin ciberseguridad OT explícita en ningún programa. Fuentes (APA 7): (Agencia Nacional del Espectro, 2023; Alcaraz y Lopez, 2022; Alotaibi, 2023; CEPAL, 2025a; Comisión de Regulación de Comunicaciones, 2022; CRC, 2024; Ethernet-APL, 2022; MarketsandMarkets, 2026; McKinsey & Company, 2026; Ministerio de Tecnologías de la Información y las Comunicaciones y Departamento Nacional de Planeación, 2023; Parlamento Europeo y Consejo de la Unión Europea, 2024; Patel et al., 2024; Patiño et al., 2025; Rockwell Automation, 2026; Stewart et al., 2025; UIT, 2025; World Bank, 2023; Zakariah et al., 2025)."
+      }
+    },
+    {
+      "id": "T22",
+      "name": "Electrónica de electrodomésticos, gasodomésticos y climatización residencial",
+      "nameLines": [
+        "Electrodomésticos y",
+        "Climatización Residencial"
+      ],
+      "code": "L22",
+      "sectorId": "D4",
+      "ringId": "adopt",
+      "angleOff": -38,
+      "labelDy": -18,
+      "labelDx": -100,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "IEC 60335-2-40 elevó la carga de propano de 340 g a 988 g; bombas de calor y climatización eficiente; patentes de controladores VRF zonales; adopción de hidrocarburos y lineamientos para manejo de refrigerantes.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Control inverter en refrigeración y climatización doméstica y su extensión a flujo variable residencial y comercial ligero",
+          "Electrónica de gasodomésticos: encendido, control de llama y detección de fugas",
+          "Fuentes de alimentación conmutadas de alta eficiencia y etiquetado energético",
+          "Adaptación de equipos domésticos a refrigerantes de hidrocarburos",
+          "Interfaces de usuario y control embebido en electrodomésticos"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). IEC 60335-2-40 elevó la carga de propano de 340 g a 988 g (ASERCOM, 2022; Cooling Post, 2022); bombas de calor y climatización eficiente (International Energy Agency, s. f.-b, 2026b); patentes de controladores VRF zonales (SENA Red de Electrónica, 2026c); adopción de hidrocarburos y lineamientos para manejo de refrigerantes (Ministerio de Ambiente y Desarrollo Sostenible y Servicio Nacional de Aprendizaje, 2018; Nowak, 2024); diagnóstico de fallas en aires acondicionados residenciales (Al-Zubedi y Jama, 2024; Jiang et al., 2024; Sales et al., 2021; Trushliakov et al., 2024). Aires acondicionados de recinto de USD 80.620 a 146.110 millones (2025-2035) (Next Move Strategy Consulting, 2026), refrigeradores inverter de USD 35.030 a 54.440 millones (2026-2033) (Verified Market Reports, 2026a) y estufas de gas domésticas de USD 3.500 a 5.800 millones (2025-2034) (Verified Market Reports, 2026b); cifras de consultoras de baja trazabilidad, a triangular. Principal barrera: Heterogeneidad regulatoria en certificación de seguridad de gas; recalificación en refrigerantes inflamables. IMPLICACIÓN CEET: Brecha ALTA. 833320 (versión 2016, Red de Construcción) y 837501 cubren el control electrónico básico; falta electrónica inverter y refrigerantes de hidrocarburos. Fuentes (APA 7): (Al-Zubedi y Jama, 2024; ASERCOM, 2022; Cooling Post, 2022; GE Appliances, 2026; Grand View Research, 2025a; International Energy Agency, s. f.-b, 2026b; Jiang et al., 2024; Ministerio de Ambiente y Desarrollo Sostenible, s. f.; Ministerio de Ambiente y Desarrollo Sostenible y Servicio Nacional de Aprendizaje, 2018; Ministerio de Minas y Energía, 2015; Next Move Strategy Consulting, 2026; Nowak, 2024; Programa de las Naciones Unidas para el Medio Ambiente, 2019; Programa de las Naciones Unidas para el Medio Ambiente, Secretaría del Ozono, 2020; Sales et al., 2021; SENA Red de Electrónica, 2026c; Trushliakov et al., 2024; Verified Market Reports, 2026a, 2026b)."
+      }
+    },
+    {
+      "id": "T23",
+      "name": "Hogar conectado, interoperabilidad y gestión energética residencial",
+      "nameLines": [
+        "Hogar Conectado e",
+        "Interoperabilidad"
+      ],
+      "code": "L23",
+      "sectorId": "D4",
+      "ringId": "adopt",
+      "angleOff": 4,
+      "labelDy": -32,
+      "labelDx": -40,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "Marco HEMS y enchufe inteligente; domótica con plataformas en la nube y voz; arquitecturas híbridas y operación local; redes domésticas en malla tolerantes a fallas; interoperabilidad y sensórica ambiental.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Sistemas de gestión energética del hogar y gestión de la demanda",
+          "Enchufes y medidores inteligentes",
+          "Automatización residencial con microcontroladores conectados y asistentes de voz",
+          "Arquitecturas híbridas resilientes con operación local sin internet",
+          "Interoperabilidad multiproveedor mediante estándares abiertos",
+          "Seguridad y bienestar en el hogar mediante sensórica ambiental"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). Marco HEMS y enchufe inteligente (Ahmed et al., 2015; Muusha y Mathaba, 2021); domótica con plataformas en la nube y voz (Gurumurthy et al., 2024; Hussien et al., 2023; Malomane y Hlalele, 2023; Rastogi et al., 2025); arquitecturas híbridas y operación local (Kumar et al., 2023; Mane et al., 2021; Pawar et al., 2025); redes domésticas en malla tolerantes a fallas (Das y Bera, 2024); interoperabilidad y sensórica ambiental (Gayatri et al., 2025); patentes de asistentes de voz fuera de línea e interoperabilidad (SENA Red de Electrónica, 2026c). Principal barrera: Persistencia de ecosistemas propietarios; dependencia de la nube del proveedor. IMPLICACIÓN CEET: Brecha MODERADA. Cobertura parcial en 224204 (especificación y pruebas de producto). Fuentes (APA 7): (Ahmed et al., 2015; Das y Bera, 2024; U.S. Environmental Protection Agency, s. f.; Gayatri et al., 2025; Grand View Research, 2025e; Grün, 2026; Gurumurthy et al., 2024; Hussien et al., 2023; Kumar et al., 2023; Malomane y Hlalele, 2023; Mane et al., 2021; Mordor Intelligence, 2026b; Muusha y Mathaba, 2021; Pawar et al., 2025; Rastogi et al., 2025; SENA Red de Electrónica, 2026c)."
       }
     },
     {
       "id": "T24",
-      "name": "Sostenibilidad y economía circular en electrónica de consumo (ecodiseño y reparabilidad)",
+      "name": "Ciberseguridad por diseño y ciclo de vida de dispositivos de consumo conectados",
       "nameLines": [
-        "Sostenibilidad y Economía",
-        "Circular"
+        "Ciberseguridad de",
+        "Productos de Consumo"
       ],
       "code": "L24",
-      "sectorId": "D5",
+      "sectorId": "D4",
       "ringId": "adopt",
-      "angleOff": 28,
+      "angleOff": -26,
+      "labelDy": -32,
+      "labelDx": -80,
       "maturity": {
         "scaleId": "trl",
-        "value": 9
+        "value": 8
       },
-      "description": "Sostenibilidad y economía circular en electrónica de consumo: ecodiseño regulado (ESPR), derecho a reparar y gestión de residuos RAEE/WEEE, tema transversal creciente.",
+      "description": "La Cyber Resilience Act de la UE exige seguridad por diseño en dispositivos IoT; arquitecturas locales seguras con 47 % menos consumo que Wi-Fi; elementos seguros y PUF; actualización remota como reto de la IA de borde.",
       "metadata": {
-        "impact": "Alto",
-        "horizon": "Corto (1-2 años)",
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
         "sublines": [
-          "Reglamentación de ecodiseño para productos sostenibles (Ecodesign for Sustainable Products Regulation) aplicable progresivamente a electrodomésticos y fuentes de alimentación",
-          "Diseño para la reparabilidad y disponibilidad de repuestos («derecho a reparar»)",
-          "Gestión del fin de vida y reciclaje de residuos de aparatos eléctricos y electrónicos (RAEE/WEEE)"
+          "Ciberseguridad por diseño exigida por marcos regulatorios",
+          "Actualización remota de firmware para la gestión del ciclo de vida de seguridad",
+          "Identidad y autenticación de dispositivos"
         ],
-        "tendencias": "ALZA de origen regulatorio (TRL 6-9 según componente, en despliegue progresivo). El marco europeo de ecodiseño para productos sostenibles (Ecodesign for Sustainable Products Regulation, vigente desde 2024) amplía paulatinamente sus exigencias a electrodomésticos y fuentes de alimentación; iniciativas de «derecho a reparar» avanzan en múltiples jurisdicciones, presionando a los fabricantes hacia diseños modulares y reparables. Principal barrera: costo adicional de rediseño para reparabilidad y disparidad regulatoria entre mercados (la Unión Europea lidera, mientras la adopción en mercados en desarrollo es incipiente). IMPLICACIÓN CEET: Brecha MODERADA. Tema transversal creciente de sostenibilidad de producto electrónico; oportunidad de incorporar criterios de ecodiseño en la formación técnica."
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). La Cyber Resilience Act de la UE exige seguridad por diseño en dispositivos IoT (European Commission (Secretariat-General), 2025; Knol et al., 2025); arquitecturas locales seguras con 47 % menos consumo que Wi-Fi (Pawar et al., 2025); elementos seguros y PUF (CIDEI, 2024b); actualización remota como reto de la IA de borde (Sipola et al., 2022). Principal barrera: Costo de cumplimiento para fabricantes de bajo costo; fragmentación regulatoria. IMPLICACIÓN CEET: Brecha CRÍTICA. Requisito transversal sin cobertura explícita en ningún programa. Fuentes (APA 7): (CIDEI, 2024b; European Commission (Secretariat-General), 2025; Knol et al., 2025; Parlamento Europeo y Consejo de la Unión Europea, 2024; Pawar et al., 2025; Sipola et al., 2022)."
+      }
+    },
+    {
+      "id": "T25",
+      "name": "Sostenibilidad, ecodiseño y reparabilidad en electrónica de consumo",
+      "nameLines": [
+        "Ecodiseño y Reparabilidad"
+      ],
+      "code": "L25",
+      "sectorId": "D4",
+      "ringId": "adopt",
+      "angleOff": 30,
+      "labelDy": -60,
+      "labelDx": -100,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "Agenda europea de resiliencia y materias primas críticas (de 14 a 34) (European Commission (Secretariat-General), 2025); residuos electrónicos y salud infantil.",
+      "metadata": {
+        "impact": "Alto (maduro/desplegado)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Ecodiseño regulado para electrodomésticos y fuentes",
+          "Diseño para la reparabilidad, diagnóstico a nivel de tarjeta y disponibilidad de repuestos",
+          "Gestión del fin de vida y de los residuos de aparatos eléctricos y electrónicos"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Alto (maduro/desplegado)). Agenda europea de resiliencia y materias primas críticas (de 14 a 34) (European Commission (Secretariat-General), 2025); residuos electrónicos y salud infantil (World Health Organization, 2021); desmanufactura y diseño para el desensamble (Bründl et al., 2024). Reglamento (UE) 2025/2052 de diseño ecológico para fuentes de alimentación externas, aplicable desde 2028 (Comisión Europea, 2025); gestión integral de RAEE con responsabilidad extendida del productor en Colombia (Congreso de la República de Colombia, 2013); el \"derecho a reparar\" europeo (por confirmar con fuente primaria). Principal barrera: Costo del rediseño para reparabilidad; disparidad regulatoria entre mercados. IMPLICACIÓN CEET: Brecha MODERADA. Cobertura en 839317, 224204 (RAEE) y 837501 (eficiencia energética, RETIQ). Fuentes (APA 7): (Bründl et al., 2024; Comisión Europea, 2025; Congreso de la República de Colombia, 2013; European Commission (Secretariat-General), 2025; United Nations Industrial Development Organization, 2024; World Health Organization, 2021)."
+      }
+    },
+    {
+      "id": "T26",
+      "name": "Electrónica para contenido digital y entretenimiento",
+      "nameLines": [
+        "Contenido Digital y",
+        "Entretenimiento"
+      ],
+      "code": "L26",
+      "sectorId": "D4",
+      "ringId": "adopt",
+      "angleOff": -12,
+      "labelDy": -76,
+      "labelDx": -120,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "Evidencia indirecta: hoja de ruta de GPU con bloques apilados y patentes de IA generativa de imagen y video. Servidores GPU de USD 223.800 millones (2026) a USD 1.540.000 millones (2033).",
+      "metadata": {
+        "impact": "Bajo (pertinencia formativa limitada)",
+        "horizon": "Ya / 0-12 meses",
+        "sublines": [
+          "Procesadores gráficos con núcleos de IA y renderizado neuronal",
+          "Pantallas emisivas de alto brillo y alta densidad de píxeles",
+          "Equipos de captura y producción audiovisual"
+        ],
+        "tendencias": "ALZA en adopción generalizada (TRL 7-9; fase ADOPTAR, horizonte Ya / 0-12 meses; impacto Bajo (pertinencia formativa limitada)). Evidencia indirecta: hoja de ruta de GPU con bloques apilados (Shah, 2022b) y patentes de IA generativa de imagen y video (Organización Mundial de la Propiedad Intelectual, 2024b). Servidores GPU de USD 223.800 millones (2026) a USD 1.540.000 millones (2033) (Grand View Research, 2026c); pantallas OLED de USD 59.000 a 191.900 millones (2026-2033) (Grand View Research, 2025c); panel QD-OLED de 4.500 nits anunciado para 2026 (FlatpanelsHD, 2026); Samsung Display (48 %) y LG Display (21 %) concentran los ingresos de OLED y los fabricantes chinos superan la mitad de los envíos (UBI Research, 2026). Principal barrera: Concentración de fabricación de paneles; pertinencia formativa baja para el área. IMPLICACIÓN CEET: Brecha BAJA. Línea candidata a desestimar en la Red de Electrónica y Automatización. Fuentes (APA 7): (Digital Cinema Initiatives, s. f.; FlatpanelsHD, 2026; Grand View Research, 2025b, 2025c, 2026c; Organización Mundial de la Propiedad Intelectual, 2024b; Shah, 2022b; UBI Research, 2026)."
       }
     }
   ],
@@ -837,11 +946,10 @@
   },
   "metadata": {
     "sectorAreas": {
-      "D1": "Microelectrónica, sistemas embebidos y diseño electrónico asistido\n\nCampo que abarca el diseño, fabricación y empaquetado de circuitos integrados y tarjetas electrónicas, así como las arquitecturas de cómputo y sensórica que sirven de base habilitadora a los demás campos tecnológicos del sector. (artículos científicos y patentes)",
-      "D2": "Electrónica de potencia y gestión energética\n\nCampo que abarca la conversión, control y almacenamiento de energía eléctrica, así como la instrumentación electrónica de procesos industriales y de la cadena de frío sujeta a transición regulatoria ambiental. (artículos científicos y patentes)",
-      "D3": "Automatización, control industrial y sistemas ciberfísicos inteligentes\n\nCampo que abarca el diseño, integración y mantenimiento de sistemas de control, sensórica y actuación que digitalizan y automatizan procesos productivos físicos, desde el chip de borde hasta la plataforma de supervisión. (artículos científicos y patentes)",
-      "D4": "Electrónica biomédica, aeroespacial y de movilidad\n\nCampo que abarca los sistemas electrónicos embebidos certificables y de alta confiabilidad aplicados a sectores con exigencias regulatorias estrictas: salud, defensa/aeroespacial y transporte. (artículos científicos y patentes)",
-      "D5": "Electrónica de consumo, electrodomésticos y contenido digital\n\nCampo que abarca los sistemas electrónicos embebidos en bienes de consumo masivo y en la creación, procesamiento y despliegue de contenido audiovisual. (artículos científicos y patentes)"
+      "D1": "Capa habilitadora de base sobre la que se construyen los demás direccionadores. Abarca de extremo a extremo la cadena de diseño y manufactura: circuitos integrados y sistemas en chip (incluidas las arquitecturas de procesador abiertas como una opción más de diseño), empaquetado e integración heterogénea, sistemas embebidos con inteligencia artificial en el borde, sensórica avanzada y diseño, fabricación, inspección y circularidad de tarjetas de circuito impreso.\n\nIndicadores clave: penetración de mercado de la arquitectura abierta RISC-V de 2,5 % (2021) a 33,7 % (2031) y una cuarta parte de los ingresos de procesadores de IA provenientes de dispositivos de borde (RISC-V International, 2025b); la Ley de Chips de la UE moviliza 43.000 millones de euros hacia 2030 (Ragonnaud, 2024); solicitudes PCT en semiconductores +6,1 % en 2025 (Organización Mundial de la Propiedad Intelectual, 2026); mercado de chips de IA de borde > USD 80.000 millones en 2036 (Chang, 2026) y 129 millones de procesadores RISC-V para IA de borde en 2030 (ABI Research, 2024). TRL agregado predominante: 3-9 (coexisten flujos de diseño, firmware y ensamble maduros con integración post-silicio y cómputo neuromórfico en fase temprana).\n\nEs la base habilitadora horizontal: cada chip, sensor o tarjeta de los direccionadores D2, D3 y D4 se origina en este campo.\n\nAT1.1 Microelectrónica y semiconductores: circuitos integrados, sistemas en chip e integración multi-dado\n\nEslabón de diseño, verificación, prototipado, empaquetado y prueba de circuitos integrados. (artículos científicos y patentes)\n\nAT1.2 Sistemas embebidos, dispositivos programables y procesamiento inteligente en el borde\n\nEslabón de desarrollo de producto: firmware, plataformas programables, IA embebida y sensórica avanzada. (artículos científicos y patentes)\n\nAT1.3 Diseño y manufactura de hardware electrónico: tarjetas de circuito impreso rígidas y flexibles\n\nEslabón de diseño, fabricación, ensamble, inspección y fin de vida de tarjetas electrónicas. (artículos científicos y patentes)",
+      "D2": "Sistemas electrónicos embebidos de alta confiabilidad y certificación exigente: dispositivos médicos, monitoreo de salud y gestión tecnológica hospitalaria; electrónica vehicular (percepción, arquitecturas zonales y gestión de baterías de tracción); aviónica y sistemas no tripulados.\n\nIndicadores clave: mercado de BMS para vehículos eléctricos de USD 13.640 millones (2025) a USD 51.780 millones (2034) (Lumenci Team, 2026); 1.898 familias de patentes en sensores de salud portables (PatSnap Insights Team, 2026b); semiconductores automotrices de USD 68.000 a 132.000 millones (2024-2030) (Signal Integrity Journal, 2025) y ADAS de USD 41.400 a 90.200 millones (2026-2033) (Grand View Research, 2026a); arquitectura zonal y controladores de dominio de USD 5.400 a 20.700 millones (2026-2035) (Global Market Insights, 2026). En Colombia rigen el Decreto 4725 de 2005, la Res. 4816 de 2008 y la Política Nacional de Dispositivos Médicos (Res. 184 de 2024) (Ministerio de la Protección Social, 2005, 2008; Ministerio de Salud y Protección Social, 2024); la habilitación sigue en la Res. 3100 de 2019, porque la Res. 1732 de 2026 fue revocada por la Res. 2080 de 2026 (Ministerio de Salud y Protección Social, 2019, 2026). TRL agregado: 3-9.\n\nDemanda transversal de sensórica y semiconductores de D1 y de electrónica de potencia de D3.\n\nAT2.1 Dispositivos biomédicos y gestión de tecnología en salud\n\nDiseño, operación, mantenimiento y vigilancia regulatoria de tecnología electromédica. (artículos científicos y patentes)\n\nAT2.2 Electrónica vehicular, aviónica y sistemas autónomos\n\nElectrónica a bordo de vehículos terrestres, aéreos y espaciales bajo requisitos de seguridad funcional. (artículos científicos y patentes)",
+      "D3": "Digitalización y autonomía de los procesos físicos industriales y comerciales: instrumentación, control, PLC/SIS, robótica, IIoT, ciberseguridad OT e IA aplicada al mantenimiento y la calidad. Incluye la electrónica que hace eficiente el uso de la energía (conversión de potencia, microrredes) y la refrigeración y climatización comercial e industrial, enfocada en la configuración, parametrización y operación de las tecnologías actuales bajo el Protocolo de Montreal, la Enmienda de Kigali y los ODS 7, 9 y 13.\n\nIndicadores clave: 5,5 millones de robots industriales instalados en 2026 y ~15.000 humanoides (Stewart et al., 2025); 46 % de los fabricantes sufrió un incidente de ciberseguridad en el último año (Rockwell Automation, 2026); Kigali ratificada por 172 países y Res. 0130 de 2024 con reducción del 80 % de cupos de HFC hacia 2045 (International Energy Agency, 2026b; Ministerio de Ambiente y Desarrollo Sostenible y Ministerio de Comercio, Industria y Turismo, 2024); los sistemas transcríticos de CO2 con variadores reducen el consumo 30-39 % (Danfoss Climate Solutions, 2024); mercado VRF de USD 16.070 a 40.470 millones (2025-2034) (Fortune Business Insights, 2026d); 95 % de los fabricantes invierte o planea invertir en IA/ML (Rockwell Automation, 2025); seguridad OT de USD 27.390 a 58.940 millones (2026-2031) (MarketsandMarkets, 2026). TRL agregado: 5-9.\n\nSe articula con D1 (componentes y embebidos) y con D2 (electromovilidad a bordo).\n\nAT3.1 Electrónica de potencia y gestión eficiente de la energía\n\nConversión, control y almacenamiento de energía eléctrica en industria, transporte y redes. (artículos científicos y patentes)\n\nAT3.2 Refrigeración y climatización comercial e industrial (HVAC&R)\n\nElectrónica de control, diagnóstico y seguridad de sistemas de refrigeración y climatización comercial e industrial. (artículos científicos y patentes)\n\nAT3.3 Automatización, sistemas digitales e infraestructura conectada\n\nIntegración de instrumentación, control, robótica, analítica y comunicaciones en los procesos productivos. (artículos científicos y patentes)",
+      "D4": "Sistemas electrónicos en bienes de consumo: electrodomésticos, gasodomésticos, refrigeración, climatización y ventilación residencial, hogar conectado, ciberseguridad y sostenibilidad de producto, y electrónica de contenido digital. La climatización residencial se trata aquí, delimitada por su campo de aplicación; la comercial e industrial, en D3.\n\nIndicadores clave: el Reglamento de Ciberresiliencia de la UE (Reglamento (UE) 2024/2847) exige ciberseguridad por diseño en todo producto con elementos digitales, con obligaciones de notificación desde septiembre de 2026 y aplicación plena en diciembre de 2027 (Parlamento Europeo y Consejo de la Unión Europea, 2024); IEC 60335-2-40 elevó el límite de carga de propano de 340 g a 988 g (ASERCOM, 2022; Cooling Post, 2022); aires acondicionados de recinto de USD 80.620 a 146.110 millones (2025-2035) (Next Move Strategy Consulting, 2026); refrigeradores inverter de USD 35.030 a 54.440 millones (2026-2033) (Verified Market Reports, 2026a); más de 750 productos Matter, con certificación exclusiva en Thread 1.4 para los nuevos enrutadores de borde desde 2026 (Grün, 2026). TRL agregado: 6-9.\n\nMayor exposición al consumidor final y a la regulación de sostenibilidad y ciberseguridad de producto; se articula con D3 (potencia y climatización) y D1 (diseño y circularidad del hardware).\n\nAT4.1 Electrodomésticos, climatización residencial y hogar conectado\n\nElectrónica embebida en bienes de consumo masivo y el hogar, con su ciberseguridad y ciclo de vida. (artículos científicos y patentes)\n\nAT4.2 Electrónica para contenido digital y entretenimiento\n\nElectrónica para creación, procesamiento y visualización de contenido audiovisual (evidencia débil en el corpus). (artículos científicos y patentes)"
     }
   }
 }

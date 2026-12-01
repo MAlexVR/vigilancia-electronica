@@ -262,6 +262,21 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
           const hitWidth = Math.min(150, Math.max(28, longestLine * fontSize * 0.62));
           const hitTop = pos.y - r - 4;
           const hitBottom = pos.y + labelDy + lineCount * fontSize * 1.3 + 4;
+          const labelDx = tech.labelDx ?? 0;
+          const labelHalfW = (longestLine * fontSize * 0.55) / 2;
+          const showLeader = Math.abs(labelDx) > 24 || labelDy < 0 || labelDy > 34;
+          const leaderX = pos.x + labelDx;
+          const leaderY =
+            labelDy < 0
+              ? pos.y + labelDy + (lineCount - 1) * fontSize * 1.2 + 3
+              : pos.y + labelDy - fontSize - 1;
+          const balanceHalfW = Math.max(hitWidth / 2, Math.abs(labelDx) + labelHalfW);
+          const balanceHalfH = Math.max(
+            r + 4,
+            hitBottom - pos.y,
+            Math.abs(labelDy - fontSize),
+            Math.abs(labelDy + (lineCount - 1) * fontSize * 1.2 + fontSize * 0.3),
+          );
 
           return (
             <g
@@ -293,6 +308,36 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
                 fill="transparent"
                 pointerEvents="all"
               />
+              {/* Bounding-box balancer — invisible and inert. Automation and
+                  assistive "click the centre of the element" targeting use the
+                  centre of this <g>'s bounding box, which a label placed away
+                  from its dot would drag off the dot (onto a ring fill that
+                  then intercepts the click). A transparent rect, symmetric
+                  around the dot and as large as dot + hit-area + label, keeps
+                  that centre on the dot without catching any pointer event. */}
+              <rect
+                x={pos.x - balanceHalfW}
+                y={pos.y - balanceHalfH}
+                width={balanceHalfW * 2}
+                height={balanceHalfH * 2}
+                fill="none"
+                pointerEvents="none"
+                aria-hidden="true"
+              />
+              {/* Leader line — only when the label is displaced from its dot,
+                  so the dot-label pairing stays unambiguous in dense rings. */}
+              {showLeader && (
+                <line
+                  x1={pos.x}
+                  y1={pos.y}
+                  x2={leaderX}
+                  y2={leaderY}
+                  stroke={sector.color}
+                  strokeWidth={0.8}
+                  opacity={0.55}
+                  pointerEvents="none"
+                />
+              )}
               {/* Focus ring — visible only when keyboard-focused */}
               {isFocused && (
                 <circle

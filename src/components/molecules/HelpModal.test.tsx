@@ -27,7 +27,7 @@ describe("HelpModal — Trajectory Map education section", () => {
     expect(screen.queryByText(/avance/i)).not.toBeInTheDocument();
   });
 
-  it("clarifies that layers L1-L4 are not the L01-L24 technology line codes", () => {
+  it("clarifies that layers L1-L4 are not the L01-L26 technology line codes", () => {
     render(<HelpModal open onOpenChange={() => {}} />);
 
     expect(screen.getByText(/no deben confundirse con los códigos de línea/)).toBeInTheDocument();

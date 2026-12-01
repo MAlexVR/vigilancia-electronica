@@ -19,32 +19,57 @@ describe("data/electronica --in-dir integration", () => {
     expect(parsed.warnings).toEqual([]);
   });
 
-  it("produces exactly 5 sectors (D1-D5) and 24 items (L01-L24)", () => {
+  it("produces exactly 4 sectors (D1-D4) and 26 items (L01-L26)", () => {
     const parsed = readInDir(DATA_DIR);
     const { schema, errors } = transform(parsed, {
       id: "ceet-electronica-2026-2036",
       title: "Radar Tecnológico — Electrónica CEET 2026-2036",
     });
     expect(errors).toEqual([]);
-    expect(schema.sectors).toHaveLength(5);
-    expect(schema.items).toHaveLength(24);
-    expect(schema.sectors.map((s) => s.id).sort()).toEqual(["D1", "D2", "D3", "D4", "D5"]);
+    expect(schema.sectors).toHaveLength(4);
+    expect(schema.items).toHaveLength(26);
+    expect(schema.sectors.map((s) => s.id).sort()).toEqual(["D1", "D2", "D3", "D4"]);
     const codes = schema.items.map((i) => i.code).sort();
-    expect(codes).toEqual(Array.from({ length: 24 }, (_, i) => `L${String(i + 1).padStart(2, "0")}`));
+    expect(codes).toEqual(Array.from({ length: 26 }, (_, i) => `L${String(i + 1).padStart(2, "0")}`));
   });
 
-  it("maps L01-L05 to D1 ... L21-L24 to D5 and keeps narrative cross-references on the renumbered codes", () => {
+  it("maps L01-L08 to D1, L09-L14 to D2, L15-L21 to D3 and L22-L26 to D4, with the official línea names", () => {
     const parsed = readInDir(DATA_DIR);
     const { schema } = transform(parsed, { id: "t", title: "t" });
+    const sectorOf = (n: number) => (n <= 8 ? "D1" : n <= 14 ? "D2" : n <= 21 ? "D3" : "D4");
     schema.items.forEach((item) => {
       const n = Number((item.code as string).slice(1));
-      expect(item.sectorId).toBe(`D${Math.ceil(n / 5)}`);
+      expect(item.sectorId).toBe(sectorOf(n));
     });
     const byCode = new Map(schema.items.map((i) => [i.code as string, i]));
-    expect(byCode.get("L03")?.metadata?.tendencias).toContain("relacionado con L14");
-    expect(byCode.get("L04")?.metadata?.tendencias).toContain("relacionado con L02");
-    expect(byCode.get("L14")?.name).toMatch(/Edge AI/);
-    expect(byCode.get("L02")?.name).toMatch(/PCB/);
+    expect(byCode.get("L04")?.name).toMatch(/Inteligencia artificial embebida/);
+    expect(byCode.get("L06")?.name).toMatch(/circuito impreso/);
+    expect(byCode.get("L26")?.name).toMatch(/entretenimiento/);
+  });
+
+  it("reads ring, TRL, impact and horizon straight from the workbook header of each línea", () => {
+    const parsed = readInDir(DATA_DIR);
+    const { schema } = transform(parsed, { id: "t", title: "t" });
+    const byCode = new Map(schema.items.map((i) => [i.code as string, i]));
+    const expected: Record<string, [string, number, string, string]> = {
+      L03: ["adopt", 8, "Alto (maduro/desplegado)", "Ya / 0-12 meses"],
+      L04: ["trial", 6, "Alto", "0-12 meses / 1-3 años"],
+      L02: ["assess", 4, "Medio (monitoreo)", "3-5 / 5-10 años"],
+      L05: ["monitor", 2, "Medio (monitoreo)", "3-5 / 5-10 años"],
+      L26: ["adopt", 8, "Bajo (pertinencia formativa limitada)", "Ya / 0-12 meses"],
+    };
+    for (const [code, [ring, trl, impact, horizon]] of Object.entries(expected)) {
+      const item = byCode.get(code)!;
+      expect(item.ringId, code).toBe(ring);
+      expect(item.maturity?.value, code).toBe(trl);
+      expect(item.metadata?.impact, code).toBe(impact);
+      expect(item.metadata?.horizon, code).toBe(horizon);
+    }
+    const phase = (code: string) => String(byCode.get(code)!.metadata?.tendencias).match(/fase ([A-ZÁ]+),/)?.[1];
+    schema.items.forEach((item) => {
+      const ringByPhase: Record<string, string> = { ADOPTAR: "adopt", PROBAR: "trial", EVALUAR: "assess", MONITOREAR: "monitor" };
+      expect(item.ringId, item.code as string).toBe(ringByPhase[phase(item.code as string)!]);
+    });
   });
 
   it("draws curated short labels on the radar: numbered sectors and at most 3 narrow lines per item", () => {
@@ -105,11 +130,11 @@ describe("data/electronica --in-dir integration", () => {
     });
   });
 
-  it("folds ÁREAS TECNOLÓGICAS into schema.metadata.sectorAreas for all 5 sectors, without adding fields to RadarSector", () => {
+  it("folds ÁREAS TECNOLÓGICAS into schema.metadata.sectorAreas for all 4 sectors, without adding fields to RadarSector", () => {
     const parsed = readInDir(DATA_DIR);
     const { schema } = transform(parsed, { id: "t", title: "t" });
     const sectorAreas = schema.metadata?.sectorAreas as Record<string, string>;
-    expect(Object.keys(sectorAreas).sort()).toEqual(["D1", "D2", "D3", "D4", "D5"]);
+    expect(Object.keys(sectorAreas).sort()).toEqual(["D1", "D2", "D3", "D4"]);
     Object.values(sectorAreas).forEach((text) => expect(text.length).toBeGreaterThan(0));
     schema.sectors.forEach((sector) => {
       expect(sector).not.toHaveProperty("description");

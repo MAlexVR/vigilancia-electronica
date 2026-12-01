@@ -1,14 +1,14 @@
 # Vigilancia Tecnológica CEET — Radar y Mapa de Trayectoria | Electrónica 2026-2036
 
-![Version](https://img.shields.io/badge/version-1.3.1-39A900?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.4.0-39A900?style=flat-square)
 ![SENA](https://img.shields.io/badge/SENA-CEET-00324D?style=flat-square)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38BDF8?style=flat-square&logo=tailwindcss)
-![Tests](https://img.shields.io/badge/tests-237%20passing-brightgreen?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-273%20passing-brightgreen?style=flat-square)
 
-Aplicación web interactiva para la vigilancia científico-tecnológica y prospectiva del área de Electrónica del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA, Bogotá D.C. Integra dos herramientas complementarias: el **Radar Tecnológico** (madurez y adopción de 24 tecnologías en un horizonte 2026-2036) y el **Mapa de Trayectoria Tecnológica** (evolución de capacidades del área en el tiempo, por direccionador estratégico).
+Aplicación web interactiva para la vigilancia científico-tecnológica y prospectiva del área de Electrónica del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA, Bogotá D.C. Integra dos herramientas complementarias: el **Radar Tecnológico** (madurez y adopción de 26 tecnologías en un horizonte 2026-2036) y el **Mapa de Trayectoria Tecnológica** (evolución de capacidades del área en el tiempo, por direccionador estratégico).
 
 Grupo de Investigación, Innovación y Producción Académica — **GICS**
 
@@ -48,20 +48,19 @@ Consulta `docs/architectural-blueprint-v5.md` para el plan completo de fases.
 
 ### Contenido
 
-- **24 tecnologías** organizadas en **5 direccionadores del desarrollo (D1-D5)**
+- **26 tecnologías** organizadas en **4 direccionadores del desarrollo (D1-D4)**
 - **4 anillos de adopción**: ADOPTAR, PROBAR, EVALUAR, MONITOREAR
 - **Indicador de madurez** basado en niveles TRL (1-9)
-- **Tabla de nomenclaturas** completa con códigos L01-L24
+- **Tabla de nomenclaturas** completa con códigos L01-L26
 
 ### Direccionadores
 
-| ID  | Direccionador                                                                 | Tecnologías |
-| --- | ------------------------------------------------------------------------------ | ----------- |
-| D1  | Microelectrónica, semiconductores y diseño electrónico avanzado                | 5           |
-| D2  | Electrónica de potencia, energía y electrificación sostenible                  | 5           |
-| D3  | Inteligencia distribuida y automatización industrial avanzada                  | 5           |
-| D4  | Electrónica aplicada a sectores estratégicos: salud, aeroespacial y movilidad  | 5           |
-| D5  | Electrónica de consumo masivo, hogar inteligente y medios digitales            | 4           |
+| ID  | Direccionador                                          | Tecnologías |
+| --- | ------------------------------------------------------ | ----------- |
+| D1  | Diseño de dispositivos y sistemas electrónicos         | 8           |
+| D2  | Electrónica aplicada de alta confiabilidad             | 6           |
+| D3  | Automatización industrial avanzada, inteligente y sostenible | 7     |
+| D4  | Electrónica de consumo masivo                          | 5           |
 
 ### Características
 
@@ -78,7 +77,7 @@ Consulta `docs/architectural-blueprint-v5.md` para el plan completo de fases.
 
 El Mapa de Trayectoria es la segunda herramienta de la plataforma. Responde la pregunta que el Radar no responde: **¿cómo evolucionan las capacidades del área a lo largo del tiempo para alcanzar la visión tecnológica 2036?**
 
-> **Estado actual.** La capa L1 (Tecnologías) se deriva del Radar Tecnológico; las capas L2-L4 se transcriben de las Tablas 9, 10 y 11 y del numeral 6.5 del informe GOR-F-012 (V5.1). El horizonte de cada ítem se hereda de la línea tecnológica vinculada y la brecha es la que declara la narrativa de esa línea; la priorización definitiva sigue a cargo del vigía tecnológico y del experto del programa.
+> **Estado actual.** La capa L1 (Tecnologías) se deriva del Radar Tecnológico; las capas L2-L4 se transcriben de las Tablas 8 a 11 y del numeral 6.5 del informe GOR-F-012 (V5.8). El horizonte de cada ítem se hereda de la línea tecnológica vinculada y la brecha es la que declara la narrativa de esa línea; la priorización definitiva sigue a cargo del vigía tecnológico y del experto del programa.
 
 ### Qué visualiza
 
@@ -86,10 +85,10 @@ Un grid swimlane × tiempo con **4 capas (filas)** y **5 horizontes (columnas)**
 
 | Capas (swimlanes) | Descripción |
 |-------------------|-------------|
-| **L1 — Tecnologías** | Las 24 tecnologías del radar, posicionadas en su horizonte de adopción (derivado del campo `horizon` de radar-data). Badge de TRL por nodo. |
-| **L2 — Infraestructura** | Ambientes, laboratorios y equipos a desarrollar o adquirir (Tabla 11 y capacidad instalada del numeral 6.5). |
-| **L3 — Talento & I+D+i** | Acciones curriculares por programa (Tabla 9), proyectos SENNOVA/semilleros (Tabla 11) y rutas de formación (numeral 6.5). |
-| **L4 — Alianzas** | Aliados estratégicos con tipo de relación (Tabla 10 y aliados potenciales de la Tabla 11). |
+| **L1 — Tecnologías** | Las 26 tecnologías del radar, posicionadas en su horizonte de adopción (derivado del campo `horizon` de radar-data). Badge de TRL por nodo. |
+| **L2 — Infraestructura** | Ambientes, laboratorios y equipos a desarrollar o adquirir (Tablas 8, 10 y 11 y capacidad instalada del numeral 6.5). |
+| **L3 — Talento & I+D+i** | Acciones curriculares por programa (Tabla 8), proyectos SENNOVA/semilleros (Tablas 10 y 11) y rutas de formación (numeral 6.5). |
+| **L4 — Alianzas** | Aliados estratégicos con tipo de relación (Tabla 9 y aliados potenciales de la Tabla 10). |
 
 | Horizontes (columnas) | Rango |
 |-----------------------|-------|
@@ -99,7 +98,7 @@ Un grid swimlane × tiempo con **4 capas (filas)** y **5 horizontes (columnas)**
 | 3–5 años | Consolidación estratégica |
 | 5–10 años | Visión prospectiva 2036 |
 
-**Selector por direccionador**: tabs D1–D5 permiten ver la hoja de ruta de cada área estratégica de forma independiente.
+**Selector por direccionador**: tabs D1–D4 permiten ver la hoja de ruta de cada área estratégica de forma independiente.
 
 **Modal con export PDF**: captura del DOM con `html-to-image` + `jsPDF`, A4 landscape, 3× resolución, disponible desde el botón de exportación dentro del modal.
 
@@ -135,10 +134,10 @@ radar-data.ts ──► trajectory-data.electronica.ts ──► <TrajectoryMap 
 
 `src/lib/trajectory-data.electronica.ts` es el adaptador que consume los datos institucionales y los conforma al contrato del motor:
 
-- **5 direccionadores** (D1–D5), derivados de `SECTORS` del radar para coherencia visual
-- **45 ítems en total**: 24 tecnologías (L1), una por cada entrada de `TECHNOLOGIES`, y 21 ítems de apoyo transcritos del informe (4 en L2, 6 en L3 y 11 en L4). Donde un direccionador no tiene ítems en una capa, el motor muestra su estado vacío nativo.
-- **Principio anti-fabricación**: solo se transcriben textos del informe, con la misma disciplina de citas que Telecomunicaciones (`// JUICIO:` / `Fundamento:` y `source` con la tabla de origen). **Criterio de horizonte**: el ítem hereda el horizonte de su línea vinculada y solo se adelanta cuando el informe da una fecha o capacidad ya instalada. **Criterio de brecha**: la que declara la narrativa de la línea («IMPLICACIÓN CEET»); se marcan Crítica y Alta, y las alianzas no llevan brecha.
-- **Fuente única de verdad**: las tecnologías se referencian desde radar-data, no se duplican; el horizonte se deriva con `normalizeHorizon()`
+- **4 direccionadores** (D1–D4), derivados de `SECTORS` del radar para coherencia visual
+- **79 ítems en total**: 26 tecnologías (L1), una por cada entrada de `TECHNOLOGIES`, y 53 ítems de apoyo transcritos del informe (20 en L2, 18 en L3 y 15 en L4); las capas L2-L4 se alimentan de las Tablas 8 a 11 y del numeral 6.5 del informe V5.8.
+- **Principio anti-fabricación**: solo se transcriben textos del informe, con la misma disciplina de citas que Telecomunicaciones (`// JUICIO:` / `Fundamento:` y `source` con la tabla de origen). **Criterio de horizonte**: la Tabla 7 da cada línea con dos horizontes consecutivos y el mapa la ubica en el segundo (el «final», numeral 1.3.1); cada ítem L2-L4 hereda el de su línea vinculada y solo se adelanta cuando el informe da una fecha o capacidad ya instalada. **Criterio de brecha**: la que declara la narrativa de la línea («IMPLICACIÓN CEET»); se marcan Crítica y Alta, y las alianzas no llevan brecha.
+- **Fuente única de verdad**: las tecnologías se referencian desde radar-data, no se duplican; el horizonte se deriva con `horizonOf()` del adaptador
 
 ---
 
@@ -217,7 +216,7 @@ npm run test:ui
 npx vitest run --coverage
 ```
 
-El suite cubre **259 tests** distribuidos en dos grandes módulos:
+El suite cubre **273 tests** distribuidos en dos grandes módulos:
 
 **Módulo Radar (core):**
 - `src/core/geometry.test.ts` — Geometría SVG pura
@@ -231,7 +230,7 @@ El suite cubre **259 tests** distribuidos en dos grandes módulos:
 - `src/lib/trajectory/layout.test.ts` — Agrupadores puros (byDriver, byLayer, byHorizon)
 - `src/lib/trajectory/config.test.ts` — Validación del contrato de configuración
 - `src/lib/trajectory/arch.test.ts` — Test arquitectónico: verifica el desacoplamiento del motor
-- `src/lib/trajectory-data.electronica.test.ts` — Dataset Electrónica: L1 poblada, L2-L4 vacías (anti-fabricación), marcador `PENDING:` presente
+- `src/lib/trajectory-data.electronica.test.ts` — Dataset Electrónica: L1 de las 26 líneas, L2-L4 transcritas del informe (anti-fabricación), brechas y horizontes fijados
 - `src/lib/trajectory-data.electronica.render.test.tsx` — Render con datos reales del componente genérico
 - `src/components/trajectory/TrajectoryNode.test.tsx` — Nodo individual
 - `src/components/trajectory/TrajectoryMap.test.tsx` — Mapa completo con config/dataset real
@@ -257,7 +256,7 @@ Tests en `e2e/radar.spec.ts`:
 
 Workflow en `.github/workflows/ci.yml`:
 - **Lint & TypeCheck**: ESLint + `tsc --noEmit`
-- **Test**: Vitest (259 tests)
+- **Test**: Vitest (273 tests)
 - **E2E**: Playwright
 - **Build**: Next.js production build
 
@@ -370,6 +369,16 @@ messages/
 
 ## Changelog
 
+### v1.4.0 — Informe V5.8: 4 direccionadores y 26 líneas (diciembre de 2026)
+
+- **Modelo nuevo** (`Electronica_2026_2036.xlsx` e informe `GORF012 … V5.8`): 4 direccionadores (D1 Diseño de dispositivos y sistemas electrónicos, D2 Electrónica aplicada de alta confiabilidad, D3 Automatización industrial avanzada, inteligente y sostenible, D4 Electrónica de consumo masivo) y 26 líneas (L01-L26). Las líneas se renumeraron y varias cambiaron de nombre y alcance.
+- **Valores explícitos, sin rúbrica**: el Excel declara TRL, fase, horizonte e impacto de cada línea; se leen tal cual. El radar ubica la línea en el anillo de su fase y usa el TRL central del rango (7-9 → 8, 5-7 → 6, 3-5 → 4, 1-3 → 2), como el informe. La rúbrica R1-R5 ya no interviene (ver `data/electronica/curation-log.md`).
+- **Radar**: cuatro cuadrantes de 90° (el ancho del sector se deriva del número de sectores), radios de anillo reajustados al nuevo reparto (11 en Adoptar, 10 en Probar, 4 en Evaluar y 1 en Monitorear), posiciones calculadas por `scripts/sync-electronica-sheet.ts` y líneas guía entre el punto y su etiqueta cuando esta se desplaza.
+- **Mapas de trayectoria**: capa L1 con las 26 líneas en el horizonte final de la Tabla 7; capas L2-L4 rehechas con 53 ítems de las Tablas 8, 9, 10 y 11 y del numeral 6.5 del informe V5.8 (prioridad P1/P2 y puntaje en el detalle).
+- **Brechas**: 7 críticas y 5 altas, las mismas que cuenta el informe.
+- **Modales**: la Ayuda cita ahora las líneas L01-L26 y «Acerca de» muestra «Diciembre 2026».
+- **Accesibilidad del punto**: un rectángulo invisible mantiene el centro del grupo SVG sobre el punto aunque su etiqueta esté desplazada, de modo que el clic al centro no caiga en el fondo del anillo.
+
 ### v1.3.1 — Excel corregido y ajustes menores (octubre de 2026)
 
 - **Datos**: se ingiere el Excel con las correcciones de forma (frase final de L02, sufijo de las áreas tecnológicas y referencias cruzadas a las líneas renumeradas).
@@ -403,7 +412,7 @@ messages/
 - **Modal con export PDF**: `TrajectoryModal.tsx` — integra el motor con el dataset de Electrónica; export vía `downloadElementAsPDF` (html-to-image + jsPDF, A4 landscape, 3× resolución) desde `src/core/export.ts`.
 - **Punto de entrada en el encabezado**: botón "Mapa de Trayectoria Tecnológica" en el Header (desktop y móvil), igual que en Telecomunicaciones. Se retira el placeholder anterior (`TrajectoryMapCard.tsx`).
 - **Ayuda**: nueva sección educativa sobre el Mapa de Trayectoria en `HelpModal.tsx`.
-- **Suite de tests ampliada**: 259 tests — motor lógico, motor UI, dataset de Electrónica (incluye prueba explícita de que L2-L4 no fabrican datos), modal e integración con el Header.
+- **Suite de tests ampliada**: 273 tests — motor lógico, motor UI, dataset de Electrónica (incluye prueba explícita de que L2-L4 no fabrican datos), modal e integración con el Header.
 
 ### v1.0.0 — Versión inicial (2026)
 

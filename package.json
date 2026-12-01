@@ -1,6 +1,6 @@
 {
   "name": "vigilancia-electronica",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "description": "Radar Tecnológico Interactivo — Electrónica CEET 2026-2036 | SENA",
   "private": true,
   "scripts": {
@@ -14,6 +14,7 @@
     "test:e2e": "playwright test",
     "data:build": "tsx tools/ingest-xlsx/src/index.ts",
     "data:validate": "tsx scripts/validate-data.ts",
+    "data:sync": "tsx scripts/sync-electronica-sheet.ts",
     "api:extract": "tsc -p tsconfig.build.json && api-extractor run --local",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"

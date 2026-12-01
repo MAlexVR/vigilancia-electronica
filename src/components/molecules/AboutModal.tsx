@@ -76,7 +76,7 @@ export function AboutModal({ open, onOpenChange }: AboutModalProps) {
             </p>
             <p className="flex justify-between items-center pb-0.5 pt-1">
               <span className="font-semibold text-sena-blue">Actualización</span>
-              <span className="text-right text-xs">Octubre 2026</span>
+              <span className="text-right text-xs">Diciembre 2026</span>
             </p>
           </div>
 

@@ -1,16 +1,61 @@
 id,label,shortLabel,startAngle,color,bgLight,bgDark,icon,areaTecnologica,radarLabel
-D1,"Microelectrónica, semiconductores y diseño electrónico avanzado","D1: Microelectrónica, semiconductores y diseño electrónico avanzado",-18,#1565C0,#E3F2FD,"rgba(21,101,192,0.12)",🔬,"Microelectrónica, sistemas embebidos y diseño electrónico asistido
+D1,Diseño de dispositivos y sistemas electrónicos,D1: Diseño de dispositivos y sistemas electrónicos,-90,#1565C0,#E3F2FD,"rgba(21,101,192,0.12)",🔬,"Capa habilitadora de base sobre la que se construyen los demás direccionadores. Abarca de extremo a extremo la cadena de diseño y manufactura: circuitos integrados y sistemas en chip (incluidas las arquitecturas de procesador abiertas como una opción más de diseño), empaquetado e integración heterogénea, sistemas embebidos con inteligencia artificial en el borde, sensórica avanzada y diseño, fabricación, inspección y circularidad de tarjetas de circuito impreso.
 
-Campo que abarca el diseño, fabricación y empaquetado de circuitos integrados y tarjetas electrónicas, así como las arquitecturas de cómputo y sensórica que sirven de base habilitadora a los demás campos tecnológicos del sector. (artículos científicos y patentes)",D1: Microelectrónica y Diseño Electrónico
-D2,"Electrónica de potencia, energía y electrificación sostenible","D2: Electrónica de potencia, energía y electrificación sostenible",54,#C62828,#FFEBEE,"rgba(198,40,40,0.12)",⚡,"Electrónica de potencia y gestión energética
+Indicadores clave: penetración de mercado de la arquitectura abierta RISC-V de 2,5 % (2021) a 33,7 % (2031) y una cuarta parte de los ingresos de procesadores de IA provenientes de dispositivos de borde (RISC-V International, 2025b); la Ley de Chips de la UE moviliza 43.000 millones de euros hacia 2030 (Ragonnaud, 2024); solicitudes PCT en semiconductores +6,1 % en 2025 (Organización Mundial de la Propiedad Intelectual, 2026); mercado de chips de IA de borde > USD 80.000 millones en 2036 (Chang, 2026) y 129 millones de procesadores RISC-V para IA de borde en 2030 (ABI Research, 2024). TRL agregado predominante: 3-9 (coexisten flujos de diseño, firmware y ensamble maduros con integración post-silicio y cómputo neuromórfico en fase temprana).
 
-Campo que abarca la conversión, control y almacenamiento de energía eléctrica, así como la instrumentación electrónica de procesos industriales y de la cadena de frío sujeta a transición regulatoria ambiental. (artículos científicos y patentes)","D2: Potencia, Energía y Electrificación"
-D3,Inteligencia distribuida y automatización industrial avanzada,D3: Inteligencia distribuida y automatización industrial avanzada,126,#F57F17,#FFF3E0,"rgba(245,127,23,0.12)",🤖,"Automatización, control industrial y sistemas ciberfísicos inteligentes
+Es la base habilitadora horizontal: cada chip, sensor o tarjeta de los direccionadores D2, D3 y D4 se origina en este campo.
 
-Campo que abarca el diseño, integración y mantenimiento de sistemas de control, sensórica y actuación que digitalizan y automatizan procesos productivos físicos, desde el chip de borde hasta la plataforma de supervisión. (artículos científicos y patentes)",D3: Automatización Industrial Avanzada
-D4,"Electrónica aplicada a sectores estratégicos: salud, aeroespacial y movilidad","D4: Electrónica aplicada a sectores estratégicos: salud, aeroespacial y movilidad",198,#6A1B9A,#F3E5F5,"rgba(106,27,154,0.12)",🚀,"Electrónica biomédica, aeroespacial y de movilidad
+AT1.1 Microelectrónica y semiconductores: circuitos integrados, sistemas en chip e integración multi-dado
 
-Campo que abarca los sistemas electrónicos embebidos certificables y de alta confiabilidad aplicados a sectores con exigencias regulatorias estrictas: salud, defensa/aeroespacial y transporte. (artículos científicos y patentes)","D4: Salud, Aeroespacial y Movilidad"
-D5,"Electrónica de consumo masivo, hogar inteligente y medios digitales","D5: Electrónica de consumo masivo, hogar inteligente y medios digitales",270,#00695C,#E0F2F1,"rgba(0,105,92,0.12)",📱,"Electrónica de consumo, electrodomésticos y contenido digital
+Eslabón de diseño, verificación, prototipado, empaquetado y prueba de circuitos integrados. (artículos científicos y patentes)
 
-Campo que abarca los sistemas electrónicos embebidos en bienes de consumo masivo y en la creación, procesamiento y despliegue de contenido audiovisual. (artículos científicos y patentes)",D5: Electrónica de Consumo Masivo
+AT1.2 Sistemas embebidos, dispositivos programables y procesamiento inteligente en el borde
+
+Eslabón de desarrollo de producto: firmware, plataformas programables, IA embebida y sensórica avanzada. (artículos científicos y patentes)
+
+AT1.3 Diseño y manufactura de hardware electrónico: tarjetas de circuito impreso rígidas y flexibles
+
+Eslabón de diseño, fabricación, ensamble, inspección y fin de vida de tarjetas electrónicas. (artículos científicos y patentes)",D1: Diseño de Dispositivos y Sistemas
+D2,Electrónica aplicada de alta confiabilidad,D2: Electrónica aplicada de alta confiabilidad,0,#C62828,#FFEBEE,"rgba(198,40,40,0.12)",⚡,"Sistemas electrónicos embebidos de alta confiabilidad y certificación exigente: dispositivos médicos, monitoreo de salud y gestión tecnológica hospitalaria; electrónica vehicular (percepción, arquitecturas zonales y gestión de baterías de tracción); aviónica y sistemas no tripulados.
+
+Indicadores clave: mercado de BMS para vehículos eléctricos de USD 13.640 millones (2025) a USD 51.780 millones (2034) (Lumenci Team, 2026); 1.898 familias de patentes en sensores de salud portables (PatSnap Insights Team, 2026b); semiconductores automotrices de USD 68.000 a 132.000 millones (2024-2030) (Signal Integrity Journal, 2025) y ADAS de USD 41.400 a 90.200 millones (2026-2033) (Grand View Research, 2026a); arquitectura zonal y controladores de dominio de USD 5.400 a 20.700 millones (2026-2035) (Global Market Insights, 2026). En Colombia rigen el Decreto 4725 de 2005, la Res. 4816 de 2008 y la Política Nacional de Dispositivos Médicos (Res. 184 de 2024) (Ministerio de la Protección Social, 2005, 2008; Ministerio de Salud y Protección Social, 2024); la habilitación sigue en la Res. 3100 de 2019, porque la Res. 1732 de 2026 fue revocada por la Res. 2080 de 2026 (Ministerio de Salud y Protección Social, 2019, 2026). TRL agregado: 3-9.
+
+Demanda transversal de sensórica y semiconductores de D1 y de electrónica de potencia de D3.
+
+AT2.1 Dispositivos biomédicos y gestión de tecnología en salud
+
+Diseño, operación, mantenimiento y vigilancia regulatoria de tecnología electromédica. (artículos científicos y patentes)
+
+AT2.2 Electrónica vehicular, aviónica y sistemas autónomos
+
+Electrónica a bordo de vehículos terrestres, aéreos y espaciales bajo requisitos de seguridad funcional. (artículos científicos y patentes)",D2: Electrónica de Alta Confiabilidad
+D3,"Automatización industrial avanzada, inteligente y sostenible","D3: Automatización industrial avanzada, inteligente y sostenible",90,#F57F17,#FFF3E0,"rgba(245,127,23,0.12)",🤖,"Digitalización y autonomía de los procesos físicos industriales y comerciales: instrumentación, control, PLC/SIS, robótica, IIoT, ciberseguridad OT e IA aplicada al mantenimiento y la calidad. Incluye la electrónica que hace eficiente el uso de la energía (conversión de potencia, microrredes) y la refrigeración y climatización comercial e industrial, enfocada en la configuración, parametrización y operación de las tecnologías actuales bajo el Protocolo de Montreal, la Enmienda de Kigali y los ODS 7, 9 y 13.
+
+Indicadores clave: 5,5 millones de robots industriales instalados en 2026 y ~15.000 humanoides (Stewart et al., 2025); 46 % de los fabricantes sufrió un incidente de ciberseguridad en el último año (Rockwell Automation, 2026); Kigali ratificada por 172 países y Res. 0130 de 2024 con reducción del 80 % de cupos de HFC hacia 2045 (International Energy Agency, 2026b; Ministerio de Ambiente y Desarrollo Sostenible y Ministerio de Comercio, Industria y Turismo, 2024); los sistemas transcríticos de CO2 con variadores reducen el consumo 30-39 % (Danfoss Climate Solutions, 2024); mercado VRF de USD 16.070 a 40.470 millones (2025-2034) (Fortune Business Insights, 2026d); 95 % de los fabricantes invierte o planea invertir en IA/ML (Rockwell Automation, 2025); seguridad OT de USD 27.390 a 58.940 millones (2026-2031) (MarketsandMarkets, 2026). TRL agregado: 5-9.
+
+Se articula con D1 (componentes y embebidos) y con D2 (electromovilidad a bordo).
+
+AT3.1 Electrónica de potencia y gestión eficiente de la energía
+
+Conversión, control y almacenamiento de energía eléctrica en industria, transporte y redes. (artículos científicos y patentes)
+
+AT3.2 Refrigeración y climatización comercial e industrial (HVAC&R)
+
+Electrónica de control, diagnóstico y seguridad de sistemas de refrigeración y climatización comercial e industrial. (artículos científicos y patentes)
+
+AT3.3 Automatización, sistemas digitales e infraestructura conectada
+
+Integración de instrumentación, control, robótica, analítica y comunicaciones en los procesos productivos. (artículos científicos y patentes)",D3: Automatización Industrial Avanzada
+D4,Electrónica de consumo masivo,D4: Electrónica de consumo masivo,180,#6A1B9A,#F3E5F5,"rgba(106,27,154,0.12)",📱,"Sistemas electrónicos en bienes de consumo: electrodomésticos, gasodomésticos, refrigeración, climatización y ventilación residencial, hogar conectado, ciberseguridad y sostenibilidad de producto, y electrónica de contenido digital. La climatización residencial se trata aquí, delimitada por su campo de aplicación; la comercial e industrial, en D3.
+
+Indicadores clave: el Reglamento de Ciberresiliencia de la UE (Reglamento (UE) 2024/2847) exige ciberseguridad por diseño en todo producto con elementos digitales, con obligaciones de notificación desde septiembre de 2026 y aplicación plena en diciembre de 2027 (Parlamento Europeo y Consejo de la Unión Europea, 2024); IEC 60335-2-40 elevó el límite de carga de propano de 340 g a 988 g (ASERCOM, 2022; Cooling Post, 2022); aires acondicionados de recinto de USD 80.620 a 146.110 millones (2025-2035) (Next Move Strategy Consulting, 2026); refrigeradores inverter de USD 35.030 a 54.440 millones (2026-2033) (Verified Market Reports, 2026a); más de 750 productos Matter, con certificación exclusiva en Thread 1.4 para los nuevos enrutadores de borde desde 2026 (Grün, 2026). TRL agregado: 6-9.
+
+Mayor exposición al consumidor final y a la regulación de sostenibilidad y ciberseguridad de producto; se articula con D3 (potencia y climatización) y D1 (diseño y circularidad del hardware).
+
+AT4.1 Electrodomésticos, climatización residencial y hogar conectado
+
+Electrónica embebida en bienes de consumo masivo y el hogar, con su ciberseguridad y ciclo de vida. (artículos científicos y patentes)
+
+AT4.2 Electrónica para contenido digital y entretenimiento
+
+Electrónica para creación, procesamiento y visualización de contenido audiovisual (evidencia débil en el corpus). (artículos científicos y patentes)",D4: Electrónica de Consumo Masivo

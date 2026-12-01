@@ -3,7 +3,7 @@
  *
  * Verifies:
  *   1. electronicaConfig passes validateTrajectoryConfig without throwing.
- *   2. Drivers match SECTORS (D1–D5) from radar-data.
+ *   2. Drivers match SECTORS (D1–D4) from radar-data.
  *   3. 4 layers (L1–L4) and 5 horizon buckets are defined.
  *   4. buildElectronicaTrajectory() returns one Layer-1 item per TECHNOLOGIES
  *      entry, traceable to it.
@@ -21,7 +21,7 @@ import {
   electronicaConfig,
   buildElectronicaTrajectory,
 } from "./trajectory-data.electronica";
-import { validateTrajectoryConfig, normalizeHorizon } from "./trajectory";
+import { validateTrajectoryConfig } from "./trajectory";
 import { TECHNOLOGIES, SECTORS, techShortLabel } from "./radar-data";
 
 // ── Valid sets derived from config ────────────────────────────────────────────
@@ -111,7 +111,7 @@ describe("buildElectronicaTrajectory()", () => {
     }
     for (const item of support) {
       expect(item.source).toMatch(/Informe GOR-F-012/);
-      expect(item.source).toMatch(/Tabla (9|10|11)|Numeral 6\.5/);
+      expect(item.source).toMatch(/Tabla (8|9|10|11)|Numeral 6\.5/);
     }
   });
 
@@ -122,21 +122,34 @@ describe("buildElectronicaTrajectory()", () => {
       const tech = TECHNOLOGIES.find((t) => `tech-${t.code}` === linkId);
       expect(tech, `línea vinculada de ${item.id}`).toBeDefined();
       const explicit = String(item.meta?.Fundamento).startsWith("Horizonte explícito");
-      if (!explicit) expect(item.horizon).toBe(normalizeHorizon(tech!.horizon));
+      const techItem = l1.find((i) => i.meta?.Código === tech!.code);
+      if (!explicit) expect(item.horizon).toBe(techItem!.horizon);
     }
   });
 
   it("only two items advance their horizon, both with a dated or already-installed evidence in the informe", () => {
     const explicit = support.filter((i) => String(i.meta?.Fundamento).startsWith("Horizonte explícito"));
-    expect(explicit.map((i) => i.id).sort()).toEqual(["d2-l2-centros-refrigerantes", "d3-l3-talento-colombia"]);
+    expect(explicit.map((i) => i.id).sort()).toEqual(["d3-l2-centros-refrigerantes", "d3-l3-talento-colombia"]);
     explicit.forEach((i) => expect(i.horizon).toBe("ahora"));
   });
 
-  it("pins the gap of every línea to what its narrative declares, so a changed narrative fails loudly", () => {
+  it("places each línea in the final horizon of its Table 7 pair (numeral 1.3.1), so a changed horizon fails loudly", () => {
+    const expected: Record<string, string> = {
+      L01: "medio2", L02: "largo", L03: "corto", L04: "medio1", L05: "largo", L06: "medio1", L07: "corto", L08: "medio2",
+      L09: "corto", L10: "medio2", L11: "corto", L12: "medio2", L13: "medio1", L14: "medio2", L15: "medio1", L16: "medio2",
+      L17: "corto", L18: "medio1", L19: "corto", L20: "medio1", L21: "medio1", L22: "corto", L23: "corto", L24: "corto",
+      L25: "corto", L26: "corto",
+    };
+    expect(l1).toHaveLength(Object.keys(expected).length);
+    for (const item of l1) {
+      expect(item.horizon, String(item.meta?.Código)).toBe(expected[String(item.meta?.Código)]);
+    }
+  });
+
+  it("pins the gap of every línea to what its narrative declares (7 críticas, 5 altas, as in the informe), so a changed narrative fails loudly", () => {
     const expected: Record<string, string | undefined> = {
-      L01: "Crítica",
-      L06: "Alta", L08: "Alta", L10: "Alta", L11: "Alta", L14: "Alta", L15: "Alta",
-      L16: "Alta", L17: "Alta", L19: "Alta", L21: "Alta", L23: "Alta",
+      L04: "Crítica", L13: "Crítica", L15: "Crítica", L17: "Crítica", L18: "Crítica", L21: "Crítica", L24: "Crítica",
+      L01: "Alta", L09: "Alta", L12: "Alta", L14: "Alta", L22: "Alta",
     };
     for (const tech of TECHNOLOGIES) {
       expect(tech.tendencias, `narrative of ${tech.code}`).toMatch(/Brecha\s+[A-ZÁÉÍÓÚ]/);

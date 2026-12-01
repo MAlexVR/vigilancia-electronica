@@ -2,36 +2,36 @@
 
 ## Purpose
 
-Defines the manually-curated Electronics tech-watch dataset (5 direccionadores,
-25 líneas tecnológicas, 75 sublíneas) and its mapping into the reference
+Defines the manually-curated Electronics tech-watch dataset (4 direccionadores,
+26 líneas tecnológicas) and its mapping into the reference
 project's `RadarSchema` (rings/sectors/items/metadata).
 
 ## Requirements
 
 ### Requirement: Sector Mapping
 
-The system MUST represent each of the 5 `DIRECCIONADORES DEL DESARROLLO`
-(D1–D5) from the Electronics source as one `RadarSchema` sector, with the
+The system MUST represent each of the 4 `DIRECCIONADORES DEL DESARROLLO`
+(D1–D4) from the Electronics source as one `RadarSchema` sector, with the
 direccionador title as `sector.label`.
 
-#### Scenario: All five direccionadores render as sectors
+#### Scenario: All four direccionadores render as sectors
 
 - GIVEN the generated Electronics dataset JSON
 - WHEN the radar chart renders
-- THEN exactly 5 sectors are present, labeled D1 through D5 per the source pptx/xlsx
+- THEN exactly 4 sectors are present, labeled D1 through D4 per the source pptx/xlsx
 
 ### Requirement: Item Mapping with Curated Ring/TRL/Impact/Horizon
 
-The system MUST represent each of the 25 `LÍNEAS TECNOLÓGICAS` (L01–L25) as one
+The system MUST represent each of the 26 `LÍNEAS TECNOLÓGICAS` (L01–L26) as one
 `RadarSchema` item, assigned to its owning direccionador's sector, with
 `ringId`, `trlValue`, `impact`, and `horizon` values manually curated from that
 línea's `PRINCIPALES TENDENCIAS` narrative (no automated NLP extraction).
 
-#### Scenario: All 25 líneas render as items with a ring assignment
+#### Scenario: All 26 líneas render as items with a ring assignment
 
 - GIVEN the generated Electronics dataset JSON
 - WHEN the radar chart renders
-- THEN exactly 25 items are present, each assigned to one of the 4 rings and one of the 5 sectors
+- THEN exactly 26 items are present, each assigned to one of the 4 rings and one of the 4 sectors
 
 #### Scenario: Curated values are traceable, not fabricated
 
@@ -61,13 +61,13 @@ narrative.
 
 #### Scenario: Item metadata carries 3 sublines and full narrative
 
-- GIVEN any of the 25 items in the dataset
+- GIVEN any of the 26 items in the dataset
 - WHEN `item.metadata` is inspected
 - THEN `metadata.sublines` contains exactly 3 entries and `metadata.tendencias` contains the complete, unabridged source narrative text for that línea
 
 #### Scenario: Description stays short
 
-- GIVEN any of the 25 items in the dataset
+- GIVEN any of the 26 items in the dataset
 - WHEN `item.description` length is checked
 - THEN it MUST be a short summary suitable for the normal (non-expanded) `TechDetail` view, not the full tendencias text
 

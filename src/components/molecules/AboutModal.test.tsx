@@ -59,6 +59,6 @@ describe("AboutModal", () => {
     expect(
       screen.getByText(`${TECHNOLOGIES.length} tecnologías · ${SECTORS.length} direccionadores`),
     ).toBeInTheDocument();
-    expect(screen.getByText("Octubre 2026")).toBeInTheDocument();
+    expect(screen.getByText("Diciembre 2026")).toBeInTheDocument();
   });
 });
