@@ -31,6 +31,6 @@ describe("HelpModal — Trajectory Map education section", () => {
     render(<HelpModal open onOpenChange={() => {}} />);
 
     expect(screen.getByText(/no deben confundirse con los códigos de línea/)).toBeInTheDocument();
-    expect(screen.getByText(/\(L01–L24\)/)).toBeInTheDocument();
+    expect(screen.getByText(/\(L01–L26\)/)).toBeInTheDocument();
   });
 });
