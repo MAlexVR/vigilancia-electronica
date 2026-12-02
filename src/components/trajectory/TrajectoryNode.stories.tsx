@@ -80,7 +80,7 @@ export const NoMetric: Story = {
 };
 
 export const LongTitle: Story = {
-  name: "Long Title (line-clamp)",
+  name: "Long Title (wraps fully)",
   args: {
     item: {
       ...baseItem,

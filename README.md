@@ -1,6 +1,6 @@
 # Vigilancia Tecnológica CEET — Radar y Mapa de Trayectoria | Electrónica 2026-2036
 
-![Version](https://img.shields.io/badge/version-1.4.0-39A900?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.4.1-39A900?style=flat-square)
 ![SENA](https://img.shields.io/badge/SENA-CEET-00324D?style=flat-square)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)
@@ -368,6 +368,11 @@ messages/
 ---
 
 ## Changelog
+
+### v1.4.1 — Mapas de trayectoria legibles (diciembre de 2026)
+
+- **Texto completo en los nodos**: se retira el recorte a dos líneas; cada título se ve entero y la tarjeta crece según el texto.
+- **Programas de formación por nombre**: títulos, detalles y fuentes de las capas L2-L4 usan el nombre oficial del programa en lugar de su código (el código queda entre paréntesis en el campo «Programa» del detalle).
 
 ### v1.4.0 — Informe V5.8: 4 direccionadores y 26 líneas (diciembre de 2026)
 

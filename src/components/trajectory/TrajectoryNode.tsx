@@ -113,7 +113,7 @@ export function TrajectoryNode({ item, onSelect, selected = false, className }: 
       )}
 
       {/* Node title */}
-      <span className="line-clamp-2 font-medium leading-snug pr-3">{label}</span>
+      <span className="font-medium leading-snug pr-3 break-words">{label}</span>
 
       {/* Metric badge */}
       {badge && (
